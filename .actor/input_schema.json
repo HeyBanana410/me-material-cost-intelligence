@@ -1,6 +1,6 @@
 {
   "title": "M&E Material Cost Intelligence — Malaysia Official Index Monitor input",
-  "description": "Select monthly OpenDOSM M&E index records and optional change and revision checks.",
+  "description": "Start with the defaults for the latest available DOSM index records. Snapshot storage is optional.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -42,6 +42,7 @@
       "type": "array",
       "editor": "stringList",
       "description": "OpenDOSM item codes. Omit or leave empty to include all items.",
+      "default": [],
       "items": {
         "type": "string",
         "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
@@ -87,7 +88,8 @@
       "title": "Snapshot store name",
       "type": "string",
       "editor": "textfield",
-      "description": "Optional name of the Apify Key-Value Store for revision snapshots and the durable charging ledger."
+      "description": "Leave blank for a first run. Cross-run revision detection and the durable charging ledger activate only when a non-empty store name is provided and the run has permission to access that store.",
+      "default": ""
     }
   },
   "required": []
