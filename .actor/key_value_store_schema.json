@@ -1,0 +1,12 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Key-value store schema",
+  "collections": {
+    "run_summary": {
+      "title": "Run Summary",
+      "description": "Execution summary, source coverage, record counts, and revision check status.",
+      "key": "RUN_SUMMARY",
+      "contentTypes": ["application/json"]
+    }
+  }
+}

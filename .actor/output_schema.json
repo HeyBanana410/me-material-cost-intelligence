@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Normalized M&E Index Records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "run_summary": {
+      "type": "string",
+      "title": "Run Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}

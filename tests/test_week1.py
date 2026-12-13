@@ -44,6 +44,54 @@ def test_actor_input_schema():
         assert not validator.is_valid(invalid)
 
 
+def test_actor_output_and_key_value_store_schemas_are_referenced():
+    actor_dir = ROOT / ".actor"
+    actor = json.loads((actor_dir / "actor.json").read_text(encoding="utf-8"))
+    assert actor["output"] == "./output_schema.json"
+    assert actor["storages"] == {
+        "dataset": "./dataset_schema.json",
+        "keyValueStore": "./key_value_store_schema.json",
+    }
+    for relative_path in (actor["input"], actor["output"], *actor["storages"].values()):
+        assert (actor_dir / relative_path).is_file()
+
+    output = json.loads((actor_dir / actor["output"]).read_text(encoding="utf-8"))
+    assert output == {
+        "actorOutputSchemaVersion": 1,
+        "title": "Output schema",
+        "type": "object",
+        "properties": {
+            "results": {
+                "type": "string",
+                "title": "Normalized M&E Index Records",
+                "template": "{{links.apiDefaultDatasetUrl}}/items",
+            },
+            "run_summary": {
+                "type": "string",
+                "title": "Run Summary",
+                "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY",
+            },
+        },
+    }
+
+    key_value_store = json.loads(
+        (actor_dir / actor["storages"]["keyValueStore"]).read_text(encoding="utf-8")
+    )
+    assert key_value_store == {
+        "actorKeyValueStoreSchemaVersion": 1,
+        "title": "Key-value store schema",
+        "collections": {
+            "run_summary": {
+                "title": "Run Summary",
+                "description": "Execution summary, source coverage, record counts, and revision check status.",
+                "key": "RUN_SUMMARY",
+                "contentTypes": ["application/json"],
+            },
+        },
+    }
+    assert key_value_store["collections"]["run_summary"]["key"] == "RUN_SUMMARY"
+
+
 def test_dataset_schema_matches_model():
     actor_dir = ROOT / ".actor"
     actor = json.loads((actor_dir / "actor.json").read_text(encoding="utf-8"))
