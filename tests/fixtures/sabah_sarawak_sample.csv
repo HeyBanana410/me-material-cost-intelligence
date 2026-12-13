@@ -1,0 +1,2163 @@
+date,item,region,index
+2023-01-01,busduct,Sabah,100.0
+2023-02-01,busduct,Sabah,100.0
+2023-03-01,busduct,Sabah,100.0
+2023-04-01,busduct,Sabah,100.0
+2023-05-01,busduct,Sabah,100.0
+2023-06-01,busduct,Sabah,100.0
+2023-07-01,busduct,Sabah,100.0
+2023-08-01,busduct,Sabah,100.0
+2023-09-01,busduct,Sabah,100.0
+2023-10-01,busduct,Sabah,100.0
+2023-11-01,busduct,Sabah,100.0
+2023-12-01,busduct,Sabah,100.0
+2024-01-01,busduct,Sabah,100.0
+2024-02-01,busduct,Sabah,100.0
+2024-03-01,busduct,Sabah,100.0
+2024-04-01,busduct,Sabah,100.0
+2024-05-01,busduct,Sabah,100.0
+2024-06-01,busduct,Sabah,100.0
+2024-07-01,busduct,Sabah,100.0
+2024-08-01,busduct,Sabah,100.0
+2024-09-01,busduct,Sabah,100.0
+2024-10-01,busduct,Sabah,100.0
+2024-11-01,busduct,Sabah,100.0
+2024-12-01,busduct,Sabah,100.0
+2025-01-01,busduct,Sabah,100.0
+2025-02-01,busduct,Sabah,100.0
+2025-03-01,busduct,Sabah,100.0
+2025-04-01,busduct,Sabah,100.0
+2025-05-01,busduct,Sabah,100.0
+2025-06-01,busduct,Sabah,100.0
+2025-07-01,busduct,Sabah,100.0
+2025-08-01,busduct,Sabah,100.0
+2025-09-01,busduct,Sabah,100.0
+2025-10-01,busduct,Sabah,100.0
+2025-11-01,busduct,Sabah,100.0
+2025-12-01,busduct,Sabah,100.0
+2026-01-01,busduct,Sabah,100.0
+2026-02-01,busduct,Sabah,100.0
+2026-03-01,busduct,Sabah,100.0
+2026-04-01,busduct,Sabah,100.0
+2026-05-01,busduct,Sabah,100.0
+2026-06-01,busduct,Sabah,100.0
+2026-07-01,busduct,Sabah,100.0
+2026-08-01,busduct,Sabah,100.0
+2026-09-01,busduct,Sabah,100.0
+2026-10-01,busduct,Sabah,100.0
+2023-01-01,busduct,Sarawak,100.0
+2023-02-01,busduct,Sarawak,100.0
+2023-03-01,busduct,Sarawak,100.0
+2023-04-01,busduct,Sarawak,100.0
+2023-05-01,busduct,Sarawak,100.0
+2023-06-01,busduct,Sarawak,100.0
+2023-07-01,busduct,Sarawak,100.0
+2023-08-01,busduct,Sarawak,100.0
+2023-09-01,busduct,Sarawak,100.0
+2023-10-01,busduct,Sarawak,100.0
+2023-11-01,busduct,Sarawak,100.0
+2023-12-01,busduct,Sarawak,100.0
+2024-01-01,busduct,Sarawak,100.0
+2024-02-01,busduct,Sarawak,100.0
+2024-03-01,busduct,Sarawak,100.0
+2024-04-01,busduct,Sarawak,100.0
+2024-05-01,busduct,Sarawak,100.0
+2024-06-01,busduct,Sarawak,100.0
+2024-07-01,busduct,Sarawak,100.0
+2024-08-01,busduct,Sarawak,100.0
+2024-09-01,busduct,Sarawak,100.0
+2024-10-01,busduct,Sarawak,100.0
+2024-11-01,busduct,Sarawak,100.0
+2024-12-01,busduct,Sarawak,100.0
+2025-01-01,busduct,Sarawak,100.0
+2025-02-01,busduct,Sarawak,100.0
+2025-03-01,busduct,Sarawak,100.0
+2025-04-01,busduct,Sarawak,100.0
+2025-05-01,busduct,Sarawak,100.0
+2025-06-01,busduct,Sarawak,100.0
+2025-07-01,busduct,Sarawak,100.0
+2025-08-01,busduct,Sarawak,100.0
+2025-09-01,busduct,Sarawak,100.0
+2025-10-01,busduct,Sarawak,100.0
+2025-11-01,busduct,Sarawak,103.9
+2025-12-01,busduct,Sarawak,111.8
+2026-01-01,busduct,Sarawak,140.7
+2026-02-01,busduct,Sarawak,140.7
+2026-03-01,busduct,Sarawak,145.3
+2026-04-01,busduct,Sarawak,154.7
+2026-05-01,busduct,Sarawak,154.7
+2026-06-01,busduct,Sarawak,154.7
+2026-07-01,busduct,Sarawak,154.7
+2026-08-01,busduct,Sarawak,172.8
+2026-09-01,busduct,Sarawak,172.8
+2026-10-01,busduct,Sarawak,172.8
+2023-01-01,cables_conduit,Sabah,100.0
+2023-02-01,cables_conduit,Sabah,103.7
+2023-03-01,cables_conduit,Sabah,98.1
+2023-04-01,cables_conduit,Sabah,91.2
+2023-05-01,cables_conduit,Sabah,91.0
+2023-06-01,cables_conduit,Sabah,90.6
+2023-07-01,cables_conduit,Sabah,91.9
+2023-08-01,cables_conduit,Sabah,93.1
+2023-09-01,cables_conduit,Sabah,93.6
+2023-10-01,cables_conduit,Sabah,94.5
+2023-11-01,cables_conduit,Sabah,95.4
+2023-12-01,cables_conduit,Sabah,95.9
+2024-01-01,cables_conduit,Sabah,95.9
+2024-02-01,cables_conduit,Sabah,96.6
+2024-03-01,cables_conduit,Sabah,96.3
+2024-04-01,cables_conduit,Sabah,96.4
+2024-05-01,cables_conduit,Sabah,98.0
+2024-06-01,cables_conduit,Sabah,97.5
+2024-07-01,cables_conduit,Sabah,97.5
+2024-08-01,cables_conduit,Sabah,93.4
+2024-09-01,cables_conduit,Sabah,93.4
+2024-10-01,cables_conduit,Sabah,94.2
+2024-11-01,cables_conduit,Sabah,92.0
+2024-12-01,cables_conduit,Sabah,92.0
+2025-01-01,cables_conduit,Sabah,92.0
+2025-02-01,cables_conduit,Sabah,92.0
+2025-03-01,cables_conduit,Sabah,92.0
+2025-04-01,cables_conduit,Sabah,92.3
+2025-05-01,cables_conduit,Sabah,92.3
+2025-06-01,cables_conduit,Sabah,92.2
+2025-07-01,cables_conduit,Sabah,92.6
+2025-08-01,cables_conduit,Sabah,92.9
+2025-09-01,cables_conduit,Sabah,95.3
+2025-10-01,cables_conduit,Sabah,95.5
+2025-11-01,cables_conduit,Sabah,97.2
+2025-12-01,cables_conduit,Sabah,98.4
+2026-01-01,cables_conduit,Sabah,98.5
+2026-02-01,cables_conduit,Sabah,95.8
+2026-03-01,cables_conduit,Sabah,99.5
+2026-04-01,cables_conduit,Sabah,108.4
+2026-05-01,cables_conduit,Sabah,108.923367
+2026-06-01,cables_conduit,Sabah,109.146573
+2026-07-01,cables_conduit,Sabah,109.146573
+2026-08-01,cables_conduit,Sabah,108.0
+2026-09-01,cables_conduit,Sabah,108.0
+2026-10-01,cables_conduit,Sabah,108.0
+2023-01-01,cables_conduit,Sarawak,100.0
+2023-02-01,cables_conduit,Sarawak,98.7
+2023-03-01,cables_conduit,Sarawak,98.8
+2023-04-01,cables_conduit,Sarawak,98.8
+2023-05-01,cables_conduit,Sarawak,98.8
+2023-06-01,cables_conduit,Sarawak,98.8
+2023-07-01,cables_conduit,Sarawak,101.3
+2023-08-01,cables_conduit,Sarawak,101.3
+2023-09-01,cables_conduit,Sarawak,101.3
+2023-10-01,cables_conduit,Sarawak,101.3
+2023-11-01,cables_conduit,Sarawak,101.3
+2023-12-01,cables_conduit,Sarawak,101.5
+2024-01-01,cables_conduit,Sarawak,101.6
+2024-02-01,cables_conduit,Sarawak,100.5
+2024-03-01,cables_conduit,Sarawak,101.4
+2024-04-01,cables_conduit,Sarawak,101.6
+2024-05-01,cables_conduit,Sarawak,105.1
+2024-06-01,cables_conduit,Sarawak,107.7
+2024-07-01,cables_conduit,Sarawak,107.8
+2024-08-01,cables_conduit,Sarawak,104.5
+2024-09-01,cables_conduit,Sarawak,104.5
+2024-10-01,cables_conduit,Sarawak,105.6
+2024-11-01,cables_conduit,Sarawak,105.6
+2024-12-01,cables_conduit,Sarawak,105.6
+2025-01-01,cables_conduit,Sarawak,105.6
+2025-02-01,cables_conduit,Sarawak,105.6
+2025-03-01,cables_conduit,Sarawak,104.8
+2025-04-01,cables_conduit,Sarawak,104.9
+2025-05-01,cables_conduit,Sarawak,104.8
+2025-06-01,cables_conduit,Sarawak,104.8
+2025-07-01,cables_conduit,Sarawak,104.9
+2025-08-01,cables_conduit,Sarawak,104.9
+2025-09-01,cables_conduit,Sarawak,104.7
+2025-10-01,cables_conduit,Sarawak,105.0
+2025-11-01,cables_conduit,Sarawak,104.8
+2025-12-01,cables_conduit,Sarawak,105.1
+2026-01-01,cables_conduit,Sarawak,106.2
+2026-02-01,cables_conduit,Sarawak,106.7
+2026-03-01,cables_conduit,Sarawak,106.6
+2026-04-01,cables_conduit,Sarawak,107.2
+2026-05-01,cables_conduit,Sarawak,107.2
+2026-06-01,cables_conduit,Sarawak,107.2
+2026-07-01,cables_conduit,Sarawak,107.362764
+2026-08-01,cables_conduit,Sarawak,108.3
+2026-09-01,cables_conduit,Sarawak,108.2
+2026-10-01,cables_conduit,Sarawak,108.9
+2023-01-01,cables_tray_120mm_above,Sabah,100.0
+2023-02-01,cables_tray_120mm_above,Sabah,100.4
+2023-03-01,cables_tray_120mm_above,Sabah,100.4
+2023-04-01,cables_tray_120mm_above,Sabah,101.1
+2023-05-01,cables_tray_120mm_above,Sabah,101.1
+2023-06-01,cables_tray_120mm_above,Sabah,100.6
+2023-07-01,cables_tray_120mm_above,Sabah,100.6
+2023-08-01,cables_tray_120mm_above,Sabah,100.6
+2023-09-01,cables_tray_120mm_above,Sabah,100.6
+2023-10-01,cables_tray_120mm_above,Sabah,100.7
+2023-11-01,cables_tray_120mm_above,Sabah,100.9
+2023-12-01,cables_tray_120mm_above,Sabah,101.1
+2024-01-01,cables_tray_120mm_above,Sabah,101.1
+2024-02-01,cables_tray_120mm_above,Sabah,101.1
+2024-03-01,cables_tray_120mm_above,Sabah,101.5
+2024-04-01,cables_tray_120mm_above,Sabah,100.2
+2024-05-01,cables_tray_120mm_above,Sabah,99.4
+2024-06-01,cables_tray_120mm_above,Sabah,97.6
+2024-07-01,cables_tray_120mm_above,Sabah,97.6
+2024-08-01,cables_tray_120mm_above,Sabah,97.8
+2024-09-01,cables_tray_120mm_above,Sabah,95.9
+2024-10-01,cables_tray_120mm_above,Sabah,95.4
+2024-11-01,cables_tray_120mm_above,Sabah,94.8
+2024-12-01,cables_tray_120mm_above,Sabah,94.8
+2025-01-01,cables_tray_120mm_above,Sabah,94.8
+2025-02-01,cables_tray_120mm_above,Sabah,94.8
+2025-03-01,cables_tray_120mm_above,Sabah,94.8
+2025-04-01,cables_tray_120mm_above,Sabah,94.8
+2025-05-01,cables_tray_120mm_above,Sabah,94.8
+2025-06-01,cables_tray_120mm_above,Sabah,94.9
+2025-07-01,cables_tray_120mm_above,Sabah,95.3
+2025-08-01,cables_tray_120mm_above,Sabah,95.3
+2025-09-01,cables_tray_120mm_above,Sabah,96.1
+2025-10-01,cables_tray_120mm_above,Sabah,96.2
+2025-11-01,cables_tray_120mm_above,Sabah,97.0
+2025-12-01,cables_tray_120mm_above,Sabah,96.9
+2026-01-01,cables_tray_120mm_above,Sabah,97.1
+2026-02-01,cables_tray_120mm_above,Sabah,97.1
+2026-03-01,cables_tray_120mm_above,Sabah,97.9
+2026-04-01,cables_tray_120mm_above,Sabah,100.3
+2026-05-01,cables_tray_120mm_above,Sabah,100.350048
+2026-06-01,cables_tray_120mm_above,Sabah,100.365464
+2026-07-01,cables_tray_120mm_above,Sabah,100.365464
+2026-08-01,cables_tray_120mm_above,Sabah,100.8
+2026-09-01,cables_tray_120mm_above,Sabah,100.9
+2026-10-01,cables_tray_120mm_above,Sabah,101.1
+2023-01-01,cables_tray_120mm_above,Sarawak,100.0
+2023-02-01,cables_tray_120mm_above,Sarawak,98.9
+2023-03-01,cables_tray_120mm_above,Sarawak,98.9
+2023-04-01,cables_tray_120mm_above,Sarawak,99.6
+2023-05-01,cables_tray_120mm_above,Sarawak,99.6
+2023-06-01,cables_tray_120mm_above,Sarawak,99.6
+2023-07-01,cables_tray_120mm_above,Sarawak,100.9
+2023-08-01,cables_tray_120mm_above,Sarawak,100.9
+2023-09-01,cables_tray_120mm_above,Sarawak,100.9
+2023-10-01,cables_tray_120mm_above,Sarawak,100.9
+2023-11-01,cables_tray_120mm_above,Sarawak,100.9
+2023-12-01,cables_tray_120mm_above,Sarawak,99.7
+2024-01-01,cables_tray_120mm_above,Sarawak,99.7
+2024-02-01,cables_tray_120mm_above,Sarawak,99.5
+2024-03-01,cables_tray_120mm_above,Sarawak,100.3
+2024-04-01,cables_tray_120mm_above,Sarawak,98.8
+2024-05-01,cables_tray_120mm_above,Sarawak,99.4
+2024-06-01,cables_tray_120mm_above,Sarawak,98.9
+2024-07-01,cables_tray_120mm_above,Sarawak,98.9
+2024-08-01,cables_tray_120mm_above,Sarawak,97.3
+2024-09-01,cables_tray_120mm_above,Sarawak,95.4
+2024-10-01,cables_tray_120mm_above,Sarawak,94.9
+2024-11-01,cables_tray_120mm_above,Sarawak,94.1
+2024-12-01,cables_tray_120mm_above,Sarawak,94.1
+2025-01-01,cables_tray_120mm_above,Sarawak,94.1
+2025-02-01,cables_tray_120mm_above,Sarawak,94.1
+2025-03-01,cables_tray_120mm_above,Sarawak,94.2
+2025-04-01,cables_tray_120mm_above,Sarawak,94.2
+2025-05-01,cables_tray_120mm_above,Sarawak,94.1
+2025-06-01,cables_tray_120mm_above,Sarawak,94.2
+2025-07-01,cables_tray_120mm_above,Sarawak,94.5
+2025-08-01,cables_tray_120mm_above,Sarawak,94.5
+2025-09-01,cables_tray_120mm_above,Sarawak,94.6
+2025-10-01,cables_tray_120mm_above,Sarawak,94.5
+2025-11-01,cables_tray_120mm_above,Sarawak,94.5
+2025-12-01,cables_tray_120mm_above,Sarawak,94.5
+2026-01-01,cables_tray_120mm_above,Sarawak,94.7
+2026-02-01,cables_tray_120mm_above,Sarawak,94.7
+2026-03-01,cables_tray_120mm_above,Sarawak,95.0
+2026-04-01,cables_tray_120mm_above,Sarawak,95.0
+2026-05-01,cables_tray_120mm_above,Sarawak,95.0
+2026-06-01,cables_tray_120mm_above,Sarawak,95.0
+2026-07-01,cables_tray_120mm_above,Sarawak,95.0
+2026-08-01,cables_tray_120mm_above,Sarawak,94.5
+2026-09-01,cables_tray_120mm_above,Sarawak,94.7
+2026-10-01,cables_tray_120mm_above,Sarawak,94.8
+2023-01-01,cables_tray_below_120mm,Sabah,100.0
+2023-02-01,cables_tray_below_120mm,Sabah,103.5
+2023-03-01,cables_tray_below_120mm,Sabah,102.1
+2023-04-01,cables_tray_below_120mm,Sabah,99.3
+2023-05-01,cables_tray_below_120mm,Sabah,98.7
+2023-06-01,cables_tray_below_120mm,Sabah,99.3
+2023-07-01,cables_tray_below_120mm,Sabah,99.3
+2023-08-01,cables_tray_below_120mm,Sabah,100.8
+2023-09-01,cables_tray_below_120mm,Sabah,101.5
+2023-10-01,cables_tray_below_120mm,Sabah,102.6
+2023-11-01,cables_tray_below_120mm,Sabah,103.6
+2023-12-01,cables_tray_below_120mm,Sabah,104.3
+2024-01-01,cables_tray_below_120mm,Sabah,104.3
+2024-02-01,cables_tray_below_120mm,Sabah,104.5
+2024-03-01,cables_tray_below_120mm,Sabah,104.5
+2024-04-01,cables_tray_below_120mm,Sabah,105.2
+2024-05-01,cables_tray_below_120mm,Sabah,105.9
+2024-06-01,cables_tray_below_120mm,Sabah,102.8
+2024-07-01,cables_tray_below_120mm,Sabah,102.8
+2024-08-01,cables_tray_below_120mm,Sabah,101.3
+2024-09-01,cables_tray_below_120mm,Sabah,101.0
+2024-10-01,cables_tray_below_120mm,Sabah,101.9
+2024-11-01,cables_tray_below_120mm,Sabah,101.0
+2024-12-01,cables_tray_below_120mm,Sabah,101.0
+2025-01-01,cables_tray_below_120mm,Sabah,100.6
+2025-02-01,cables_tray_below_120mm,Sabah,100.6
+2025-03-01,cables_tray_below_120mm,Sabah,100.7
+2025-04-01,cables_tray_below_120mm,Sabah,100.6
+2025-05-01,cables_tray_below_120mm,Sabah,100.6
+2025-06-01,cables_tray_below_120mm,Sabah,100.5
+2025-07-01,cables_tray_below_120mm,Sabah,100.9
+2025-08-01,cables_tray_below_120mm,Sabah,101.0
+2025-09-01,cables_tray_below_120mm,Sabah,102.4
+2025-10-01,cables_tray_below_120mm,Sabah,102.7
+2025-11-01,cables_tray_below_120mm,Sabah,103.7
+2025-12-01,cables_tray_below_120mm,Sabah,104.6
+2026-01-01,cables_tray_below_120mm,Sabah,104.7
+2026-02-01,cables_tray_below_120mm,Sabah,103.7
+2026-03-01,cables_tray_below_120mm,Sabah,105.8
+2026-04-01,cables_tray_below_120mm,Sabah,111.7
+2026-05-01,cables_tray_below_120mm,Sabah,111.84
+2026-06-01,cables_tray_below_120mm,Sabah,111.719669
+2026-07-01,cables_tray_below_120mm,Sabah,111.719669
+2026-08-01,cables_tray_below_120mm,Sabah,112.1
+2026-09-01,cables_tray_below_120mm,Sabah,112.2
+2026-10-01,cables_tray_below_120mm,Sabah,112.1
+2023-01-01,cables_tray_below_120mm,Sarawak,100.0
+2023-02-01,cables_tray_below_120mm,Sarawak,99.0
+2023-03-01,cables_tray_below_120mm,Sarawak,99.0
+2023-04-01,cables_tray_below_120mm,Sarawak,99.0
+2023-05-01,cables_tray_below_120mm,Sarawak,99.0
+2023-06-01,cables_tray_below_120mm,Sarawak,99.0
+2023-07-01,cables_tray_below_120mm,Sarawak,101.2
+2023-08-01,cables_tray_below_120mm,Sarawak,101.1
+2023-09-01,cables_tray_below_120mm,Sarawak,101.1
+2023-10-01,cables_tray_below_120mm,Sarawak,101.1
+2023-11-01,cables_tray_below_120mm,Sarawak,101.1
+2023-12-01,cables_tray_below_120mm,Sarawak,100.1
+2024-01-01,cables_tray_below_120mm,Sarawak,100.0
+2024-02-01,cables_tray_below_120mm,Sarawak,99.6
+2024-03-01,cables_tray_below_120mm,Sarawak,100.4
+2024-04-01,cables_tray_below_120mm,Sarawak,100.5
+2024-05-01,cables_tray_below_120mm,Sarawak,103.3
+2024-06-01,cables_tray_below_120mm,Sarawak,105.8
+2024-07-01,cables_tray_below_120mm,Sarawak,105.8
+2024-08-01,cables_tray_below_120mm,Sarawak,103.2
+2024-09-01,cables_tray_below_120mm,Sarawak,103.1
+2024-10-01,cables_tray_below_120mm,Sarawak,103.8
+2024-11-01,cables_tray_below_120mm,Sarawak,103.8
+2024-12-01,cables_tray_below_120mm,Sarawak,103.8
+2025-01-01,cables_tray_below_120mm,Sarawak,103.8
+2025-02-01,cables_tray_below_120mm,Sarawak,103.8
+2025-03-01,cables_tray_below_120mm,Sarawak,103.6
+2025-04-01,cables_tray_below_120mm,Sarawak,103.6
+2025-05-01,cables_tray_below_120mm,Sarawak,103.6
+2025-06-01,cables_tray_below_120mm,Sarawak,103.6
+2025-07-01,cables_tray_below_120mm,Sarawak,103.8
+2025-08-01,cables_tray_below_120mm,Sarawak,103.8
+2025-09-01,cables_tray_below_120mm,Sarawak,103.8
+2025-10-01,cables_tray_below_120mm,Sarawak,103.9
+2025-11-01,cables_tray_below_120mm,Sarawak,103.8
+2025-12-01,cables_tray_below_120mm,Sarawak,103.9
+2026-01-01,cables_tray_below_120mm,Sarawak,104.3
+2026-02-01,cables_tray_below_120mm,Sarawak,104.5
+2026-03-01,cables_tray_below_120mm,Sarawak,104.6
+2026-04-01,cables_tray_below_120mm,Sarawak,104.8
+2026-05-01,cables_tray_below_120mm,Sarawak,104.8
+2026-06-01,cables_tray_below_120mm,Sarawak,104.8
+2026-07-01,cables_tray_below_120mm,Sarawak,104.8
+2026-08-01,cables_tray_below_120mm,Sarawak,104.9
+2026-09-01,cables_tray_below_120mm,Sarawak,105.0
+2026-10-01,cables_tray_below_120mm,Sarawak,105.1
+2023-01-01,cables_trunking,Sabah,100.0
+2023-02-01,cables_trunking,Sabah,103.7
+2023-03-01,cables_trunking,Sabah,98.1
+2023-04-01,cables_trunking,Sabah,91.2
+2023-05-01,cables_trunking,Sabah,91.0
+2023-06-01,cables_trunking,Sabah,90.6
+2023-07-01,cables_trunking,Sabah,91.9
+2023-08-01,cables_trunking,Sabah,93.1
+2023-09-01,cables_trunking,Sabah,93.6
+2023-10-01,cables_trunking,Sabah,94.5
+2023-11-01,cables_trunking,Sabah,95.4
+2023-12-01,cables_trunking,Sabah,95.9
+2024-01-01,cables_trunking,Sabah,95.9
+2024-02-01,cables_trunking,Sabah,96.6
+2024-03-01,cables_trunking,Sabah,96.3
+2024-04-01,cables_trunking,Sabah,96.4
+2024-05-01,cables_trunking,Sabah,98.0
+2024-06-01,cables_trunking,Sabah,97.5
+2024-07-01,cables_trunking,Sabah,97.5
+2024-08-01,cables_trunking,Sabah,93.4
+2024-09-01,cables_trunking,Sabah,93.4
+2024-10-01,cables_trunking,Sabah,94.2
+2024-11-01,cables_trunking,Sabah,92.0
+2024-12-01,cables_trunking,Sabah,92.0
+2025-01-01,cables_trunking,Sabah,92.0
+2025-02-01,cables_trunking,Sabah,92.0
+2025-03-01,cables_trunking,Sabah,92.0
+2025-04-01,cables_trunking,Sabah,92.3
+2025-05-01,cables_trunking,Sabah,92.3
+2025-06-01,cables_trunking,Sabah,92.2
+2025-07-01,cables_trunking,Sabah,92.6
+2025-08-01,cables_trunking,Sabah,92.9
+2025-09-01,cables_trunking,Sabah,95.3
+2025-10-01,cables_trunking,Sabah,95.5
+2025-11-01,cables_trunking,Sabah,97.2
+2025-12-01,cables_trunking,Sabah,98.4
+2026-01-01,cables_trunking,Sabah,98.5
+2026-02-01,cables_trunking,Sabah,95.8
+2026-03-01,cables_trunking,Sabah,99.5
+2026-04-01,cables_trunking,Sabah,108.4
+2026-05-01,cables_trunking,Sabah,108.923367
+2026-06-01,cables_trunking,Sabah,109.146573
+2026-07-01,cables_trunking,Sabah,109.146573
+2026-08-01,cables_trunking,Sabah,108.0
+2026-09-01,cables_trunking,Sabah,108.0
+2026-10-01,cables_trunking,Sabah,108.0
+2023-01-01,cables_trunking,Sarawak,100.0
+2023-02-01,cables_trunking,Sarawak,98.7
+2023-03-01,cables_trunking,Sarawak,98.8
+2023-04-01,cables_trunking,Sarawak,98.8
+2023-05-01,cables_trunking,Sarawak,98.8
+2023-06-01,cables_trunking,Sarawak,98.8
+2023-07-01,cables_trunking,Sarawak,101.3
+2023-08-01,cables_trunking,Sarawak,101.3
+2023-09-01,cables_trunking,Sarawak,101.3
+2023-10-01,cables_trunking,Sarawak,101.3
+2023-11-01,cables_trunking,Sarawak,101.3
+2023-12-01,cables_trunking,Sarawak,101.5
+2024-01-01,cables_trunking,Sarawak,101.6
+2024-02-01,cables_trunking,Sarawak,100.5
+2024-03-01,cables_trunking,Sarawak,101.4
+2024-04-01,cables_trunking,Sarawak,101.6
+2024-05-01,cables_trunking,Sarawak,105.1
+2024-06-01,cables_trunking,Sarawak,107.7
+2024-07-01,cables_trunking,Sarawak,107.8
+2024-08-01,cables_trunking,Sarawak,104.5
+2024-09-01,cables_trunking,Sarawak,104.5
+2024-10-01,cables_trunking,Sarawak,105.6
+2024-11-01,cables_trunking,Sarawak,105.6
+2024-12-01,cables_trunking,Sarawak,105.6
+2025-01-01,cables_trunking,Sarawak,105.6
+2025-02-01,cables_trunking,Sarawak,105.6
+2025-03-01,cables_trunking,Sarawak,104.8
+2025-04-01,cables_trunking,Sarawak,104.9
+2025-05-01,cables_trunking,Sarawak,104.8
+2025-06-01,cables_trunking,Sarawak,104.8
+2025-07-01,cables_trunking,Sarawak,104.9
+2025-08-01,cables_trunking,Sarawak,104.9
+2025-09-01,cables_trunking,Sarawak,104.7
+2025-10-01,cables_trunking,Sarawak,105.0
+2025-11-01,cables_trunking,Sarawak,104.8
+2025-12-01,cables_trunking,Sarawak,105.1
+2026-01-01,cables_trunking,Sarawak,106.2
+2026-02-01,cables_trunking,Sarawak,106.7
+2026-03-01,cables_trunking,Sarawak,106.6
+2026-04-01,cables_trunking,Sarawak,107.2
+2026-05-01,cables_trunking,Sarawak,107.2
+2026-06-01,cables_trunking,Sarawak,107.2
+2026-07-01,cables_trunking,Sarawak,107.362764
+2026-08-01,cables_trunking,Sarawak,108.3
+2026-09-01,cables_trunking,Sarawak,108.2
+2026-10-01,cables_trunking,Sarawak,108.9
+2023-01-01,cables_underground_120mm_above,Sabah,100.0
+2023-02-01,cables_underground_120mm_above,Sabah,100.4
+2023-03-01,cables_underground_120mm_above,Sabah,100.4
+2023-04-01,cables_underground_120mm_above,Sabah,101.1
+2023-05-01,cables_underground_120mm_above,Sabah,101.1
+2023-06-01,cables_underground_120mm_above,Sabah,100.6
+2023-07-01,cables_underground_120mm_above,Sabah,100.6
+2023-08-01,cables_underground_120mm_above,Sabah,100.6
+2023-09-01,cables_underground_120mm_above,Sabah,100.6
+2023-10-01,cables_underground_120mm_above,Sabah,100.7
+2023-11-01,cables_underground_120mm_above,Sabah,100.9
+2023-12-01,cables_underground_120mm_above,Sabah,101.1
+2024-01-01,cables_underground_120mm_above,Sabah,101.1
+2024-02-01,cables_underground_120mm_above,Sabah,101.1
+2024-03-01,cables_underground_120mm_above,Sabah,101.5
+2024-04-01,cables_underground_120mm_above,Sabah,100.2
+2024-05-01,cables_underground_120mm_above,Sabah,99.4
+2024-06-01,cables_underground_120mm_above,Sabah,97.6
+2024-07-01,cables_underground_120mm_above,Sabah,97.6
+2024-08-01,cables_underground_120mm_above,Sabah,97.8
+2024-09-01,cables_underground_120mm_above,Sabah,95.9
+2024-10-01,cables_underground_120mm_above,Sabah,95.4
+2024-11-01,cables_underground_120mm_above,Sabah,94.8
+2024-12-01,cables_underground_120mm_above,Sabah,94.8
+2025-01-01,cables_underground_120mm_above,Sabah,94.8
+2025-02-01,cables_underground_120mm_above,Sabah,94.8
+2025-03-01,cables_underground_120mm_above,Sabah,94.8
+2025-04-01,cables_underground_120mm_above,Sabah,94.8
+2025-05-01,cables_underground_120mm_above,Sabah,94.8
+2025-06-01,cables_underground_120mm_above,Sabah,94.9
+2025-07-01,cables_underground_120mm_above,Sabah,95.3
+2025-08-01,cables_underground_120mm_above,Sabah,95.3
+2025-09-01,cables_underground_120mm_above,Sabah,96.1
+2025-10-01,cables_underground_120mm_above,Sabah,96.2
+2025-11-01,cables_underground_120mm_above,Sabah,97.0
+2025-12-01,cables_underground_120mm_above,Sabah,96.9
+2026-01-01,cables_underground_120mm_above,Sabah,97.1
+2026-02-01,cables_underground_120mm_above,Sabah,97.1
+2026-03-01,cables_underground_120mm_above,Sabah,97.9
+2026-04-01,cables_underground_120mm_above,Sabah,100.3
+2026-05-01,cables_underground_120mm_above,Sabah,100.350048
+2026-06-01,cables_underground_120mm_above,Sabah,100.365464
+2026-07-01,cables_underground_120mm_above,Sabah,100.365464
+2026-08-01,cables_underground_120mm_above,Sabah,100.8
+2026-09-01,cables_underground_120mm_above,Sabah,100.9
+2026-10-01,cables_underground_120mm_above,Sabah,101.1
+2023-01-01,cables_underground_120mm_above,Sarawak,100.0
+2023-02-01,cables_underground_120mm_above,Sarawak,98.9
+2023-03-01,cables_underground_120mm_above,Sarawak,98.9
+2023-04-01,cables_underground_120mm_above,Sarawak,99.6
+2023-05-01,cables_underground_120mm_above,Sarawak,99.6
+2023-06-01,cables_underground_120mm_above,Sarawak,99.6
+2023-07-01,cables_underground_120mm_above,Sarawak,100.9
+2023-08-01,cables_underground_120mm_above,Sarawak,100.9
+2023-09-01,cables_underground_120mm_above,Sarawak,100.9
+2023-10-01,cables_underground_120mm_above,Sarawak,100.9
+2023-11-01,cables_underground_120mm_above,Sarawak,100.9
+2023-12-01,cables_underground_120mm_above,Sarawak,99.7
+2024-01-01,cables_underground_120mm_above,Sarawak,99.7
+2024-02-01,cables_underground_120mm_above,Sarawak,99.5
+2024-03-01,cables_underground_120mm_above,Sarawak,100.3
+2024-04-01,cables_underground_120mm_above,Sarawak,98.8
+2024-05-01,cables_underground_120mm_above,Sarawak,99.4
+2024-06-01,cables_underground_120mm_above,Sarawak,98.9
+2024-07-01,cables_underground_120mm_above,Sarawak,98.9
+2024-08-01,cables_underground_120mm_above,Sarawak,97.3
+2024-09-01,cables_underground_120mm_above,Sarawak,95.4
+2024-10-01,cables_underground_120mm_above,Sarawak,94.9
+2024-11-01,cables_underground_120mm_above,Sarawak,94.1
+2024-12-01,cables_underground_120mm_above,Sarawak,94.1
+2025-01-01,cables_underground_120mm_above,Sarawak,94.1
+2025-02-01,cables_underground_120mm_above,Sarawak,94.1
+2025-03-01,cables_underground_120mm_above,Sarawak,94.2
+2025-04-01,cables_underground_120mm_above,Sarawak,94.2
+2025-05-01,cables_underground_120mm_above,Sarawak,94.1
+2025-06-01,cables_underground_120mm_above,Sarawak,94.2
+2025-07-01,cables_underground_120mm_above,Sarawak,94.5
+2025-08-01,cables_underground_120mm_above,Sarawak,94.5
+2025-09-01,cables_underground_120mm_above,Sarawak,94.6
+2025-10-01,cables_underground_120mm_above,Sarawak,94.5
+2025-11-01,cables_underground_120mm_above,Sarawak,94.5
+2025-12-01,cables_underground_120mm_above,Sarawak,94.5
+2026-01-01,cables_underground_120mm_above,Sarawak,94.7
+2026-02-01,cables_underground_120mm_above,Sarawak,94.7
+2026-03-01,cables_underground_120mm_above,Sarawak,95.0
+2026-04-01,cables_underground_120mm_above,Sarawak,95.0
+2026-05-01,cables_underground_120mm_above,Sarawak,95.0
+2026-06-01,cables_underground_120mm_above,Sarawak,95.0
+2026-07-01,cables_underground_120mm_above,Sarawak,95.0
+2026-08-01,cables_underground_120mm_above,Sarawak,94.5
+2026-09-01,cables_underground_120mm_above,Sarawak,94.7
+2026-10-01,cables_underground_120mm_above,Sarawak,94.8
+2023-01-01,cables_underground_below_120mm,Sabah,100.0
+2023-02-01,cables_underground_below_120mm,Sabah,103.5
+2023-03-01,cables_underground_below_120mm,Sabah,102.1
+2023-04-01,cables_underground_below_120mm,Sabah,99.3
+2023-05-01,cables_underground_below_120mm,Sabah,98.7
+2023-06-01,cables_underground_below_120mm,Sabah,99.3
+2023-07-01,cables_underground_below_120mm,Sabah,99.3
+2023-08-01,cables_underground_below_120mm,Sabah,100.8
+2023-09-01,cables_underground_below_120mm,Sabah,101.5
+2023-10-01,cables_underground_below_120mm,Sabah,102.6
+2023-11-01,cables_underground_below_120mm,Sabah,103.6
+2023-12-01,cables_underground_below_120mm,Sabah,104.3
+2024-01-01,cables_underground_below_120mm,Sabah,104.3
+2024-02-01,cables_underground_below_120mm,Sabah,104.5
+2024-03-01,cables_underground_below_120mm,Sabah,104.5
+2024-04-01,cables_underground_below_120mm,Sabah,105.2
+2024-05-01,cables_underground_below_120mm,Sabah,105.9
+2024-06-01,cables_underground_below_120mm,Sabah,102.8
+2024-07-01,cables_underground_below_120mm,Sabah,102.8
+2024-08-01,cables_underground_below_120mm,Sabah,101.3
+2024-09-01,cables_underground_below_120mm,Sabah,101.0
+2024-10-01,cables_underground_below_120mm,Sabah,101.9
+2024-11-01,cables_underground_below_120mm,Sabah,101.0
+2024-12-01,cables_underground_below_120mm,Sabah,101.0
+2025-01-01,cables_underground_below_120mm,Sabah,100.6
+2025-02-01,cables_underground_below_120mm,Sabah,100.6
+2025-03-01,cables_underground_below_120mm,Sabah,100.7
+2025-04-01,cables_underground_below_120mm,Sabah,100.6
+2025-05-01,cables_underground_below_120mm,Sabah,100.6
+2025-06-01,cables_underground_below_120mm,Sabah,100.5
+2025-07-01,cables_underground_below_120mm,Sabah,100.9
+2025-08-01,cables_underground_below_120mm,Sabah,101.0
+2025-09-01,cables_underground_below_120mm,Sabah,102.4
+2025-10-01,cables_underground_below_120mm,Sabah,102.7
+2025-11-01,cables_underground_below_120mm,Sabah,103.7
+2025-12-01,cables_underground_below_120mm,Sabah,104.6
+2026-01-01,cables_underground_below_120mm,Sabah,104.7
+2026-02-01,cables_underground_below_120mm,Sabah,103.7
+2026-03-01,cables_underground_below_120mm,Sabah,105.8
+2026-04-01,cables_underground_below_120mm,Sabah,111.7
+2026-05-01,cables_underground_below_120mm,Sabah,111.84
+2026-06-01,cables_underground_below_120mm,Sabah,111.719669
+2026-07-01,cables_underground_below_120mm,Sabah,111.719669
+2026-08-01,cables_underground_below_120mm,Sabah,112.1
+2026-09-01,cables_underground_below_120mm,Sabah,112.2
+2026-10-01,cables_underground_below_120mm,Sabah,112.1
+2023-01-01,cables_underground_below_120mm,Sarawak,100.0
+2023-02-01,cables_underground_below_120mm,Sarawak,99.0
+2023-03-01,cables_underground_below_120mm,Sarawak,99.0
+2023-04-01,cables_underground_below_120mm,Sarawak,99.0
+2023-05-01,cables_underground_below_120mm,Sarawak,99.0
+2023-06-01,cables_underground_below_120mm,Sarawak,99.0
+2023-07-01,cables_underground_below_120mm,Sarawak,101.2
+2023-08-01,cables_underground_below_120mm,Sarawak,101.1
+2023-09-01,cables_underground_below_120mm,Sarawak,101.1
+2023-10-01,cables_underground_below_120mm,Sarawak,101.1
+2023-11-01,cables_underground_below_120mm,Sarawak,101.1
+2023-12-01,cables_underground_below_120mm,Sarawak,100.1
+2024-01-01,cables_underground_below_120mm,Sarawak,100.0
+2024-02-01,cables_underground_below_120mm,Sarawak,99.6
+2024-03-01,cables_underground_below_120mm,Sarawak,100.4
+2024-04-01,cables_underground_below_120mm,Sarawak,100.5
+2024-05-01,cables_underground_below_120mm,Sarawak,103.3
+2024-06-01,cables_underground_below_120mm,Sarawak,105.8
+2024-07-01,cables_underground_below_120mm,Sarawak,105.8
+2024-08-01,cables_underground_below_120mm,Sarawak,103.2
+2024-09-01,cables_underground_below_120mm,Sarawak,103.1
+2024-10-01,cables_underground_below_120mm,Sarawak,103.8
+2024-11-01,cables_underground_below_120mm,Sarawak,103.8
+2024-12-01,cables_underground_below_120mm,Sarawak,103.8
+2025-01-01,cables_underground_below_120mm,Sarawak,103.8
+2025-02-01,cables_underground_below_120mm,Sarawak,103.8
+2025-03-01,cables_underground_below_120mm,Sarawak,103.6
+2025-04-01,cables_underground_below_120mm,Sarawak,103.6
+2025-05-01,cables_underground_below_120mm,Sarawak,103.6
+2025-06-01,cables_underground_below_120mm,Sarawak,103.6
+2025-07-01,cables_underground_below_120mm,Sarawak,103.8
+2025-08-01,cables_underground_below_120mm,Sarawak,103.8
+2025-09-01,cables_underground_below_120mm,Sarawak,103.8
+2025-10-01,cables_underground_below_120mm,Sarawak,103.9
+2025-11-01,cables_underground_below_120mm,Sarawak,103.8
+2025-12-01,cables_underground_below_120mm,Sarawak,103.9
+2026-01-01,cables_underground_below_120mm,Sarawak,104.3
+2026-02-01,cables_underground_below_120mm,Sarawak,104.5
+2026-03-01,cables_underground_below_120mm,Sarawak,104.6
+2026-04-01,cables_underground_below_120mm,Sarawak,104.8
+2026-05-01,cables_underground_below_120mm,Sarawak,104.8
+2026-06-01,cables_underground_below_120mm,Sarawak,104.8
+2026-07-01,cables_underground_below_120mm,Sarawak,104.8
+2026-08-01,cables_underground_below_120mm,Sarawak,104.9
+2026-09-01,cables_underground_below_120mm,Sarawak,105.0
+2026-10-01,cables_underground_below_120mm,Sarawak,105.1
+2023-01-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-02-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-03-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-04-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-05-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-06-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-07-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-08-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-09-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-10-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-11-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-12-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-01-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-02-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-03-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-04-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-05-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-06-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-07-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-08-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-09-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-10-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-11-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2024-12-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-01-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-02-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-03-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-04-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-05-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-06-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-07-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-08-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-09-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-10-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-11-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2025-12-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-01-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-02-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-03-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-04-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-05-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-06-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-07-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-08-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-09-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2026-10-01,chiller_air_cooled,Sabah & Sarawak,100.0
+2023-01-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-02-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-03-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-04-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-05-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-06-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-07-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-08-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-09-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-10-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-11-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-12-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-01-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-02-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-03-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-04-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-05-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-06-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-07-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-08-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-09-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-10-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-11-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2024-12-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-01-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-02-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-03-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-04-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-05-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-06-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-07-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-08-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-09-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-10-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-11-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2025-12-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-01-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-02-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-03-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-04-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-05-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-06-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-07-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-08-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-09-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2026-10-01,chiller_water_cooled,Sabah & Sarawak,100.0
+2023-01-01,distribution_boards,Sabah,100.0
+2023-02-01,distribution_boards,Sabah,114.1
+2023-03-01,distribution_boards,Sabah,114.1
+2023-04-01,distribution_boards,Sabah,114.1
+2023-05-01,distribution_boards,Sabah,114.1
+2023-06-01,distribution_boards,Sabah,114.1
+2023-07-01,distribution_boards,Sabah,114.1
+2023-08-01,distribution_boards,Sabah,114.1
+2023-09-01,distribution_boards,Sabah,114.1
+2023-10-01,distribution_boards,Sabah,114.1
+2023-11-01,distribution_boards,Sabah,114.1
+2023-12-01,distribution_boards,Sabah,114.1
+2024-01-01,distribution_boards,Sabah,114.1
+2024-02-01,distribution_boards,Sabah,114.1
+2024-03-01,distribution_boards,Sabah,114.1
+2024-04-01,distribution_boards,Sabah,114.1
+2024-05-01,distribution_boards,Sabah,114.1
+2024-06-01,distribution_boards,Sabah,114.1
+2024-07-01,distribution_boards,Sabah,114.1
+2024-08-01,distribution_boards,Sabah,114.1
+2024-09-01,distribution_boards,Sabah,114.1
+2024-10-01,distribution_boards,Sabah,114.1
+2024-11-01,distribution_boards,Sabah,114.1
+2024-12-01,distribution_boards,Sabah,114.1
+2025-01-01,distribution_boards,Sabah,114.1
+2025-02-01,distribution_boards,Sabah,114.1
+2025-03-01,distribution_boards,Sabah,114.1
+2025-04-01,distribution_boards,Sabah,114.1
+2025-05-01,distribution_boards,Sabah,114.1
+2025-06-01,distribution_boards,Sabah,114.1
+2025-07-01,distribution_boards,Sabah,114.1
+2025-08-01,distribution_boards,Sabah,113.6
+2025-09-01,distribution_boards,Sabah,118.3
+2025-10-01,distribution_boards,Sabah,118.3
+2025-11-01,distribution_boards,Sabah,118.3
+2025-12-01,distribution_boards,Sabah,118.3
+2026-01-01,distribution_boards,Sabah,118.4
+2026-02-01,distribution_boards,Sabah,118.4
+2026-03-01,distribution_boards,Sabah,122.6
+2026-04-01,distribution_boards,Sabah,131.0
+2026-05-01,distribution_boards,Sabah,131.0
+2026-06-01,distribution_boards,Sabah,131.0
+2026-07-01,distribution_boards,Sabah,131.0
+2026-08-01,distribution_boards,Sabah,134.0
+2026-09-01,distribution_boards,Sabah,134.0
+2026-10-01,distribution_boards,Sabah,134.0
+2023-01-01,distribution_boards,Sarawak,100.0
+2023-02-01,distribution_boards,Sarawak,112.8
+2023-03-01,distribution_boards,Sarawak,112.8
+2023-04-01,distribution_boards,Sarawak,112.8
+2023-05-01,distribution_boards,Sarawak,112.8
+2023-06-01,distribution_boards,Sarawak,112.8
+2023-07-01,distribution_boards,Sarawak,113.1
+2023-08-01,distribution_boards,Sarawak,113.1
+2023-09-01,distribution_boards,Sarawak,113.1
+2023-10-01,distribution_boards,Sarawak,113.1
+2023-11-01,distribution_boards,Sarawak,113.1
+2023-12-01,distribution_boards,Sarawak,113.1
+2024-01-01,distribution_boards,Sarawak,113.1
+2024-02-01,distribution_boards,Sarawak,113.1
+2024-03-01,distribution_boards,Sarawak,113.1
+2024-04-01,distribution_boards,Sarawak,113.1
+2024-05-01,distribution_boards,Sarawak,115.0
+2024-06-01,distribution_boards,Sarawak,115.0
+2024-07-01,distribution_boards,Sarawak,115.0
+2024-08-01,distribution_boards,Sarawak,115.0
+2024-09-01,distribution_boards,Sarawak,115.0
+2024-10-01,distribution_boards,Sarawak,115.0
+2024-11-01,distribution_boards,Sarawak,115.0
+2024-12-01,distribution_boards,Sarawak,115.0
+2025-01-01,distribution_boards,Sarawak,115.0
+2025-02-01,distribution_boards,Sarawak,115.0
+2025-03-01,distribution_boards,Sarawak,115.0
+2025-04-01,distribution_boards,Sarawak,115.0
+2025-05-01,distribution_boards,Sarawak,115.0
+2025-06-01,distribution_boards,Sarawak,115.0
+2025-07-01,distribution_boards,Sarawak,115.0
+2025-08-01,distribution_boards,Sarawak,114.2
+2025-09-01,distribution_boards,Sarawak,113.5
+2025-10-01,distribution_boards,Sarawak,113.5
+2025-11-01,distribution_boards,Sarawak,113.5
+2025-12-01,distribution_boards,Sarawak,113.5
+2026-01-01,distribution_boards,Sarawak,113.5
+2026-02-01,distribution_boards,Sarawak,113.5
+2026-03-01,distribution_boards,Sarawak,113.5
+2026-04-01,distribution_boards,Sarawak,113.5
+2026-05-01,distribution_boards,Sarawak,113.5
+2026-06-01,distribution_boards,Sarawak,113.5
+2026-07-01,distribution_boards,Sarawak,113.5
+2026-08-01,distribution_boards,Sarawak,113.5
+2026-09-01,distribution_boards,Sarawak,113.5
+2026-10-01,distribution_boards,Sarawak,113.5
+2023-01-01,earthing_distribution_boards,Sabah,100.0
+2023-02-01,earthing_distribution_boards,Sabah,101.0
+2023-03-01,earthing_distribution_boards,Sabah,101.0
+2023-04-01,earthing_distribution_boards,Sabah,101.3
+2023-05-01,earthing_distribution_boards,Sabah,101.3
+2023-06-01,earthing_distribution_boards,Sabah,100.1
+2023-07-01,earthing_distribution_boards,Sabah,100.1
+2023-08-01,earthing_distribution_boards,Sabah,100.1
+2023-09-01,earthing_distribution_boards,Sabah,100.1
+2023-10-01,earthing_distribution_boards,Sabah,100.6
+2023-11-01,earthing_distribution_boards,Sabah,101.1
+2023-12-01,earthing_distribution_boards,Sabah,101.8
+2024-01-01,earthing_distribution_boards,Sabah,101.8
+2024-02-01,earthing_distribution_boards,Sabah,101.8
+2024-03-01,earthing_distribution_boards,Sabah,101.5
+2024-04-01,earthing_distribution_boards,Sabah,102.7
+2024-05-01,earthing_distribution_boards,Sabah,104.6
+2024-06-01,earthing_distribution_boards,Sabah,103.9
+2024-07-01,earthing_distribution_boards,Sabah,103.9
+2024-08-01,earthing_distribution_boards,Sabah,103.9
+2024-09-01,earthing_distribution_boards,Sabah,103.9
+2024-10-01,earthing_distribution_boards,Sabah,105.1
+2024-11-01,earthing_distribution_boards,Sabah,105.6
+2024-12-01,earthing_distribution_boards,Sabah,105.6
+2025-01-01,earthing_distribution_boards,Sabah,105.6
+2025-02-01,earthing_distribution_boards,Sabah,105.6
+2025-03-01,earthing_distribution_boards,Sabah,105.6
+2025-04-01,earthing_distribution_boards,Sabah,105.6
+2025-05-01,earthing_distribution_boards,Sabah,105.6
+2025-06-01,earthing_distribution_boards,Sabah,105.6
+2025-07-01,earthing_distribution_boards,Sabah,105.6
+2025-08-01,earthing_distribution_boards,Sabah,105.6
+2025-09-01,earthing_distribution_boards,Sabah,107.4
+2025-10-01,earthing_distribution_boards,Sabah,107.4
+2025-11-01,earthing_distribution_boards,Sabah,107.4
+2025-12-01,earthing_distribution_boards,Sabah,107.4
+2026-01-01,earthing_distribution_boards,Sabah,107.4
+2026-02-01,earthing_distribution_boards,Sabah,107.4
+2026-03-01,earthing_distribution_boards,Sabah,107.4
+2026-04-01,earthing_distribution_boards,Sabah,116.8
+2026-05-01,earthing_distribution_boards,Sabah,116.8
+2026-06-01,earthing_distribution_boards,Sabah,116.8
+2026-07-01,earthing_distribution_boards,Sabah,116.8
+2026-08-01,earthing_distribution_boards,Sabah,123.6
+2026-09-01,earthing_distribution_boards,Sabah,123.6
+2026-10-01,earthing_distribution_boards,Sabah,123.6
+2023-01-01,earthing_distribution_boards,Sarawak,100.0
+2023-02-01,earthing_distribution_boards,Sarawak,100.0
+2023-03-01,earthing_distribution_boards,Sarawak,161.6
+2023-04-01,earthing_distribution_boards,Sarawak,161.6
+2023-05-01,earthing_distribution_boards,Sarawak,161.6
+2023-06-01,earthing_distribution_boards,Sarawak,161.6
+2023-07-01,earthing_distribution_boards,Sarawak,161.6
+2023-08-01,earthing_distribution_boards,Sarawak,161.6
+2023-09-01,earthing_distribution_boards,Sarawak,161.6
+2023-10-01,earthing_distribution_boards,Sarawak,161.6
+2023-11-01,earthing_distribution_boards,Sarawak,161.6
+2023-12-01,earthing_distribution_boards,Sarawak,161.6
+2024-01-01,earthing_distribution_boards,Sarawak,161.6
+2024-02-01,earthing_distribution_boards,Sarawak,161.6
+2024-03-01,earthing_distribution_boards,Sarawak,161.6
+2024-04-01,earthing_distribution_boards,Sarawak,161.6
+2024-05-01,earthing_distribution_boards,Sarawak,165.1
+2024-06-01,earthing_distribution_boards,Sarawak,165.1
+2024-07-01,earthing_distribution_boards,Sarawak,165.1
+2024-08-01,earthing_distribution_boards,Sarawak,165.1
+2024-09-01,earthing_distribution_boards,Sarawak,165.1
+2024-10-01,earthing_distribution_boards,Sarawak,165.1
+2024-11-01,earthing_distribution_boards,Sarawak,165.1
+2024-12-01,earthing_distribution_boards,Sarawak,165.1
+2025-01-01,earthing_distribution_boards,Sarawak,165.1
+2025-02-01,earthing_distribution_boards,Sarawak,165.1
+2025-03-01,earthing_distribution_boards,Sarawak,165.1
+2025-04-01,earthing_distribution_boards,Sarawak,165.1
+2025-05-01,earthing_distribution_boards,Sarawak,165.1
+2025-06-01,earthing_distribution_boards,Sarawak,165.1
+2025-07-01,earthing_distribution_boards,Sarawak,165.1
+2025-08-01,earthing_distribution_boards,Sarawak,165.1
+2025-09-01,earthing_distribution_boards,Sarawak,165.1
+2025-10-01,earthing_distribution_boards,Sarawak,165.1
+2025-11-01,earthing_distribution_boards,Sarawak,165.1
+2025-12-01,earthing_distribution_boards,Sarawak,165.1
+2026-01-01,earthing_distribution_boards,Sarawak,165.1
+2026-02-01,earthing_distribution_boards,Sarawak,165.1
+2026-03-01,earthing_distribution_boards,Sarawak,165.1
+2026-04-01,earthing_distribution_boards,Sarawak,165.1
+2026-05-01,earthing_distribution_boards,Sarawak,165.1
+2026-06-01,earthing_distribution_boards,Sarawak,165.1
+2026-07-01,earthing_distribution_boards,Sarawak,165.1
+2026-08-01,earthing_distribution_boards,Sarawak,171.2
+2026-09-01,earthing_distribution_boards,Sarawak,171.2
+2026-10-01,earthing_distribution_boards,Sarawak,174.3
+2023-01-01,earthing_switchgears,Sabah,100.0
+2023-02-01,earthing_switchgears,Sabah,101.0
+2023-03-01,earthing_switchgears,Sabah,101.0
+2023-04-01,earthing_switchgears,Sabah,101.3
+2023-05-01,earthing_switchgears,Sabah,101.3
+2023-06-01,earthing_switchgears,Sabah,100.1
+2023-07-01,earthing_switchgears,Sabah,100.1
+2023-08-01,earthing_switchgears,Sabah,100.1
+2023-09-01,earthing_switchgears,Sabah,100.1
+2023-10-01,earthing_switchgears,Sabah,100.6
+2023-11-01,earthing_switchgears,Sabah,101.1
+2023-12-01,earthing_switchgears,Sabah,101.8
+2024-01-01,earthing_switchgears,Sabah,101.8
+2024-02-01,earthing_switchgears,Sabah,101.8
+2024-03-01,earthing_switchgears,Sabah,101.5
+2024-04-01,earthing_switchgears,Sabah,102.7
+2024-05-01,earthing_switchgears,Sabah,104.6
+2024-06-01,earthing_switchgears,Sabah,103.9
+2024-07-01,earthing_switchgears,Sabah,103.9
+2024-08-01,earthing_switchgears,Sabah,103.9
+2024-09-01,earthing_switchgears,Sabah,103.9
+2024-10-01,earthing_switchgears,Sabah,105.1
+2024-11-01,earthing_switchgears,Sabah,105.6
+2024-12-01,earthing_switchgears,Sabah,105.6
+2025-01-01,earthing_switchgears,Sabah,105.6
+2025-02-01,earthing_switchgears,Sabah,105.6
+2025-03-01,earthing_switchgears,Sabah,105.6
+2025-04-01,earthing_switchgears,Sabah,105.6
+2025-05-01,earthing_switchgears,Sabah,105.6
+2025-06-01,earthing_switchgears,Sabah,105.6
+2025-07-01,earthing_switchgears,Sabah,105.6
+2025-08-01,earthing_switchgears,Sabah,105.6
+2025-09-01,earthing_switchgears,Sabah,107.4
+2025-10-01,earthing_switchgears,Sabah,107.4
+2025-11-01,earthing_switchgears,Sabah,107.4
+2025-12-01,earthing_switchgears,Sabah,107.4
+2026-01-01,earthing_switchgears,Sabah,107.4
+2026-02-01,earthing_switchgears,Sabah,107.4
+2026-03-01,earthing_switchgears,Sabah,107.4
+2026-04-01,earthing_switchgears,Sabah,116.8
+2026-05-01,earthing_switchgears,Sabah,116.8
+2026-06-01,earthing_switchgears,Sabah,116.8
+2026-07-01,earthing_switchgears,Sabah,116.8
+2026-08-01,earthing_switchgears,Sabah,123.6
+2026-09-01,earthing_switchgears,Sabah,123.6
+2026-10-01,earthing_switchgears,Sabah,123.6
+2023-01-01,earthing_switchgears,Sarawak,100.0
+2023-02-01,earthing_switchgears,Sarawak,100.0
+2023-03-01,earthing_switchgears,Sarawak,161.6
+2023-04-01,earthing_switchgears,Sarawak,161.6
+2023-05-01,earthing_switchgears,Sarawak,161.6
+2023-06-01,earthing_switchgears,Sarawak,161.6
+2023-07-01,earthing_switchgears,Sarawak,161.6
+2023-08-01,earthing_switchgears,Sarawak,161.6
+2023-09-01,earthing_switchgears,Sarawak,161.6
+2023-10-01,earthing_switchgears,Sarawak,161.6
+2023-11-01,earthing_switchgears,Sarawak,161.6
+2023-12-01,earthing_switchgears,Sarawak,161.6
+2024-01-01,earthing_switchgears,Sarawak,161.6
+2024-02-01,earthing_switchgears,Sarawak,161.6
+2024-03-01,earthing_switchgears,Sarawak,161.6
+2024-04-01,earthing_switchgears,Sarawak,161.6
+2024-05-01,earthing_switchgears,Sarawak,165.1
+2024-06-01,earthing_switchgears,Sarawak,165.1
+2024-07-01,earthing_switchgears,Sarawak,165.1
+2024-08-01,earthing_switchgears,Sarawak,165.1
+2024-09-01,earthing_switchgears,Sarawak,165.1
+2024-10-01,earthing_switchgears,Sarawak,165.1
+2024-11-01,earthing_switchgears,Sarawak,165.1
+2024-12-01,earthing_switchgears,Sarawak,165.1
+2025-01-01,earthing_switchgears,Sarawak,165.1
+2025-02-01,earthing_switchgears,Sarawak,165.1
+2025-03-01,earthing_switchgears,Sarawak,165.1
+2025-04-01,earthing_switchgears,Sarawak,165.1
+2025-05-01,earthing_switchgears,Sarawak,165.1
+2025-06-01,earthing_switchgears,Sarawak,165.1
+2025-07-01,earthing_switchgears,Sarawak,165.1
+2025-08-01,earthing_switchgears,Sarawak,165.1
+2025-09-01,earthing_switchgears,Sarawak,165.1
+2025-10-01,earthing_switchgears,Sarawak,165.1
+2025-11-01,earthing_switchgears,Sarawak,165.1
+2025-12-01,earthing_switchgears,Sarawak,165.1
+2026-01-01,earthing_switchgears,Sarawak,165.1
+2026-02-01,earthing_switchgears,Sarawak,165.1
+2026-03-01,earthing_switchgears,Sarawak,165.1
+2026-04-01,earthing_switchgears,Sarawak,165.1
+2026-05-01,earthing_switchgears,Sarawak,165.1
+2026-06-01,earthing_switchgears,Sarawak,165.1
+2026-07-01,earthing_switchgears,Sarawak,165.1
+2026-08-01,earthing_switchgears,Sarawak,171.2
+2026-09-01,earthing_switchgears,Sarawak,171.2
+2026-10-01,earthing_switchgears,Sarawak,174.3
+2023-01-01,generator_500kva_below,Sabah,100.0
+2023-02-01,generator_500kva_below,Sabah,100.0
+2023-03-01,generator_500kva_below,Sabah,100.0
+2023-04-01,generator_500kva_below,Sabah,100.0
+2023-05-01,generator_500kva_below,Sabah,100.0
+2023-06-01,generator_500kva_below,Sabah,100.0
+2023-07-01,generator_500kva_below,Sabah,100.0
+2023-08-01,generator_500kva_below,Sabah,100.0
+2023-09-01,generator_500kva_below,Sabah,100.0
+2023-10-01,generator_500kva_below,Sabah,100.0
+2023-11-01,generator_500kva_below,Sabah,100.0
+2023-12-01,generator_500kva_below,Sabah,100.0
+2024-01-01,generator_500kva_below,Sabah,100.0
+2024-02-01,generator_500kva_below,Sabah,100.0
+2024-03-01,generator_500kva_below,Sabah,100.0
+2024-04-01,generator_500kva_below,Sabah,100.0
+2024-05-01,generator_500kva_below,Sabah,100.0
+2024-06-01,generator_500kva_below,Sabah,100.0
+2024-07-01,generator_500kva_below,Sabah,100.0
+2024-08-01,generator_500kva_below,Sabah,100.0
+2024-09-01,generator_500kva_below,Sabah,100.0
+2024-10-01,generator_500kva_below,Sabah,100.0
+2024-11-01,generator_500kva_below,Sabah,100.0
+2024-12-01,generator_500kva_below,Sabah,100.0
+2025-01-01,generator_500kva_below,Sabah,100.0
+2025-02-01,generator_500kva_below,Sabah,100.0
+2025-03-01,generator_500kva_below,Sabah,100.0
+2025-04-01,generator_500kva_below,Sabah,100.0
+2025-05-01,generator_500kva_below,Sabah,100.0
+2025-06-01,generator_500kva_below,Sabah,100.0
+2025-07-01,generator_500kva_below,Sabah,100.0
+2025-08-01,generator_500kva_below,Sabah,100.0
+2025-09-01,generator_500kva_below,Sabah,100.0
+2025-10-01,generator_500kva_below,Sabah,100.0
+2025-11-01,generator_500kva_below,Sabah,100.0
+2025-12-01,generator_500kva_below,Sabah,100.0
+2026-01-01,generator_500kva_below,Sabah,100.0
+2026-02-01,generator_500kva_below,Sabah,100.0
+2026-03-01,generator_500kva_below,Sabah,100.0
+2026-04-01,generator_500kva_below,Sabah,100.0
+2026-05-01,generator_500kva_below,Sabah,100.0
+2026-06-01,generator_500kva_below,Sabah,100.0
+2026-07-01,generator_500kva_below,Sabah,100.0
+2026-08-01,generator_500kva_below,Sabah,100.0
+2026-09-01,generator_500kva_below,Sabah,100.0
+2026-10-01,generator_500kva_below,Sabah,100.0
+2023-01-01,generator_500kva_below,Sarawak,100.0
+2023-02-01,generator_500kva_below,Sarawak,100.0
+2023-03-01,generator_500kva_below,Sarawak,100.0
+2023-04-01,generator_500kva_below,Sarawak,100.0
+2023-05-01,generator_500kva_below,Sarawak,100.0
+2023-06-01,generator_500kva_below,Sarawak,100.0
+2023-07-01,generator_500kva_below,Sarawak,100.0
+2023-08-01,generator_500kva_below,Sarawak,100.0
+2023-09-01,generator_500kva_below,Sarawak,100.0
+2023-10-01,generator_500kva_below,Sarawak,100.0
+2023-11-01,generator_500kva_below,Sarawak,100.0
+2023-12-01,generator_500kva_below,Sarawak,100.0
+2024-01-01,generator_500kva_below,Sarawak,100.0
+2024-02-01,generator_500kva_below,Sarawak,100.0
+2024-03-01,generator_500kva_below,Sarawak,100.0
+2024-04-01,generator_500kva_below,Sarawak,100.0
+2024-05-01,generator_500kva_below,Sarawak,100.0
+2024-06-01,generator_500kva_below,Sarawak,100.0
+2024-07-01,generator_500kva_below,Sarawak,100.0
+2024-08-01,generator_500kva_below,Sarawak,100.0
+2024-09-01,generator_500kva_below,Sarawak,100.0
+2024-10-01,generator_500kva_below,Sarawak,100.0
+2024-11-01,generator_500kva_below,Sarawak,100.0
+2024-12-01,generator_500kva_below,Sarawak,100.0
+2025-01-01,generator_500kva_below,Sarawak,100.0
+2025-02-01,generator_500kva_below,Sarawak,100.0
+2025-03-01,generator_500kva_below,Sarawak,100.0
+2025-04-01,generator_500kva_below,Sarawak,100.0
+2025-05-01,generator_500kva_below,Sarawak,100.0
+2025-06-01,generator_500kva_below,Sarawak,100.0
+2025-07-01,generator_500kva_below,Sarawak,100.0
+2025-08-01,generator_500kva_below,Sarawak,100.0
+2025-09-01,generator_500kva_below,Sarawak,100.0
+2025-10-01,generator_500kva_below,Sarawak,100.0
+2025-11-01,generator_500kva_below,Sarawak,100.0
+2025-12-01,generator_500kva_below,Sarawak,100.0
+2026-01-01,generator_500kva_below,Sarawak,100.0
+2026-02-01,generator_500kva_below,Sarawak,100.0
+2026-03-01,generator_500kva_below,Sarawak,100.0
+2026-04-01,generator_500kva_below,Sarawak,100.0
+2026-05-01,generator_500kva_below,Sarawak,100.0
+2026-06-01,generator_500kva_below,Sarawak,100.0
+2026-07-01,generator_500kva_below,Sarawak,100.0
+2026-08-01,generator_500kva_below,Sarawak,100.0
+2026-09-01,generator_500kva_below,Sarawak,100.0
+2026-10-01,generator_500kva_below,Sarawak,100.0
+2023-01-01,generator_above_500kva,Sabah,100.0
+2023-02-01,generator_above_500kva,Sabah,100.0
+2023-03-01,generator_above_500kva,Sabah,100.0
+2023-04-01,generator_above_500kva,Sabah,100.0
+2023-05-01,generator_above_500kva,Sabah,100.0
+2023-06-01,generator_above_500kva,Sabah,100.0
+2023-07-01,generator_above_500kva,Sabah,100.0
+2023-08-01,generator_above_500kva,Sabah,100.0
+2023-09-01,generator_above_500kva,Sabah,100.0
+2023-10-01,generator_above_500kva,Sabah,100.0
+2023-11-01,generator_above_500kva,Sabah,100.0
+2023-12-01,generator_above_500kva,Sabah,100.0
+2024-01-01,generator_above_500kva,Sabah,100.0
+2024-02-01,generator_above_500kva,Sabah,100.0
+2024-03-01,generator_above_500kva,Sabah,100.0
+2024-04-01,generator_above_500kva,Sabah,100.0
+2024-05-01,generator_above_500kva,Sabah,100.0
+2024-06-01,generator_above_500kva,Sabah,100.0
+2024-07-01,generator_above_500kva,Sabah,100.0
+2024-08-01,generator_above_500kva,Sabah,100.0
+2024-09-01,generator_above_500kva,Sabah,100.0
+2024-10-01,generator_above_500kva,Sabah,100.0
+2024-11-01,generator_above_500kva,Sabah,100.0
+2024-12-01,generator_above_500kva,Sabah,100.0
+2025-01-01,generator_above_500kva,Sabah,100.0
+2025-02-01,generator_above_500kva,Sabah,100.0
+2025-03-01,generator_above_500kva,Sabah,100.0
+2025-04-01,generator_above_500kva,Sabah,100.0
+2025-05-01,generator_above_500kva,Sabah,100.0
+2025-06-01,generator_above_500kva,Sabah,100.0
+2025-07-01,generator_above_500kva,Sabah,100.0
+2025-08-01,generator_above_500kva,Sabah,100.0
+2025-09-01,generator_above_500kva,Sabah,100.0
+2025-10-01,generator_above_500kva,Sabah,100.0
+2025-11-01,generator_above_500kva,Sabah,100.0
+2025-12-01,generator_above_500kva,Sabah,100.0
+2026-01-01,generator_above_500kva,Sabah,100.0
+2026-02-01,generator_above_500kva,Sabah,100.0
+2026-03-01,generator_above_500kva,Sabah,100.0
+2026-04-01,generator_above_500kva,Sabah,100.0
+2026-05-01,generator_above_500kva,Sabah,100.0
+2026-06-01,generator_above_500kva,Sabah,100.0
+2026-07-01,generator_above_500kva,Sabah,100.0
+2026-08-01,generator_above_500kva,Sabah,100.0
+2026-09-01,generator_above_500kva,Sabah,100.0
+2026-10-01,generator_above_500kva,Sabah,100.0
+2023-01-01,generator_above_500kva,Sarawak,100.0
+2023-02-01,generator_above_500kva,Sarawak,100.0
+2023-03-01,generator_above_500kva,Sarawak,100.0
+2023-04-01,generator_above_500kva,Sarawak,100.0
+2023-05-01,generator_above_500kva,Sarawak,100.0
+2023-06-01,generator_above_500kva,Sarawak,100.0
+2023-07-01,generator_above_500kva,Sarawak,100.0
+2023-08-01,generator_above_500kva,Sarawak,100.0
+2023-09-01,generator_above_500kva,Sarawak,100.0
+2023-10-01,generator_above_500kva,Sarawak,100.0
+2023-11-01,generator_above_500kva,Sarawak,100.0
+2023-12-01,generator_above_500kva,Sarawak,100.0
+2024-01-01,generator_above_500kva,Sarawak,100.0
+2024-02-01,generator_above_500kva,Sarawak,100.0
+2024-03-01,generator_above_500kva,Sarawak,100.0
+2024-04-01,generator_above_500kva,Sarawak,100.0
+2024-05-01,generator_above_500kva,Sarawak,100.0
+2024-06-01,generator_above_500kva,Sarawak,100.0
+2024-07-01,generator_above_500kva,Sarawak,100.0
+2024-08-01,generator_above_500kva,Sarawak,100.0
+2024-09-01,generator_above_500kva,Sarawak,100.0
+2024-10-01,generator_above_500kva,Sarawak,100.0
+2024-11-01,generator_above_500kva,Sarawak,100.0
+2024-12-01,generator_above_500kva,Sarawak,100.0
+2025-01-01,generator_above_500kva,Sarawak,100.0
+2025-02-01,generator_above_500kva,Sarawak,100.0
+2025-03-01,generator_above_500kva,Sarawak,100.0
+2025-04-01,generator_above_500kva,Sarawak,100.0
+2025-05-01,generator_above_500kva,Sarawak,100.0
+2025-06-01,generator_above_500kva,Sarawak,100.0
+2025-07-01,generator_above_500kva,Sarawak,100.0
+2025-08-01,generator_above_500kva,Sarawak,100.0
+2025-09-01,generator_above_500kva,Sarawak,100.0
+2025-10-01,generator_above_500kva,Sarawak,100.0
+2025-11-01,generator_above_500kva,Sarawak,100.0
+2025-12-01,generator_above_500kva,Sarawak,100.0
+2026-01-01,generator_above_500kva,Sarawak,100.0
+2026-02-01,generator_above_500kva,Sarawak,100.0
+2026-03-01,generator_above_500kva,Sarawak,100.0
+2026-04-01,generator_above_500kva,Sarawak,100.0
+2026-05-01,generator_above_500kva,Sarawak,100.0
+2026-06-01,generator_above_500kva,Sarawak,100.0
+2026-07-01,generator_above_500kva,Sarawak,100.0
+2026-08-01,generator_above_500kva,Sarawak,100.0
+2026-09-01,generator_above_500kva,Sarawak,100.0
+2026-10-01,generator_above_500kva,Sarawak,100.0
+2023-01-01,lightning_protection,Sabah,100.0
+2023-02-01,lightning_protection,Sabah,101.0
+2023-03-01,lightning_protection,Sabah,101.0
+2023-04-01,lightning_protection,Sabah,101.3
+2023-05-01,lightning_protection,Sabah,101.3
+2023-06-01,lightning_protection,Sabah,100.1
+2023-07-01,lightning_protection,Sabah,100.1
+2023-08-01,lightning_protection,Sabah,100.1
+2023-09-01,lightning_protection,Sabah,100.1
+2023-10-01,lightning_protection,Sabah,100.6
+2023-11-01,lightning_protection,Sabah,101.1
+2023-12-01,lightning_protection,Sabah,101.8
+2024-01-01,lightning_protection,Sabah,101.8
+2024-02-01,lightning_protection,Sabah,101.8
+2024-03-01,lightning_protection,Sabah,101.5
+2024-04-01,lightning_protection,Sabah,102.7
+2024-05-01,lightning_protection,Sabah,104.6
+2024-06-01,lightning_protection,Sabah,103.9
+2024-07-01,lightning_protection,Sabah,103.9
+2024-08-01,lightning_protection,Sabah,103.9
+2024-09-01,lightning_protection,Sabah,103.9
+2024-10-01,lightning_protection,Sabah,105.1
+2024-11-01,lightning_protection,Sabah,105.6
+2024-12-01,lightning_protection,Sabah,105.6
+2025-01-01,lightning_protection,Sabah,105.6
+2025-02-01,lightning_protection,Sabah,105.6
+2025-03-01,lightning_protection,Sabah,105.6
+2025-04-01,lightning_protection,Sabah,105.6
+2025-05-01,lightning_protection,Sabah,105.6
+2025-06-01,lightning_protection,Sabah,105.6
+2025-07-01,lightning_protection,Sabah,105.6
+2025-08-01,lightning_protection,Sabah,105.6
+2025-09-01,lightning_protection,Sabah,107.4
+2025-10-01,lightning_protection,Sabah,107.4
+2025-11-01,lightning_protection,Sabah,107.4
+2025-12-01,lightning_protection,Sabah,107.4
+2026-01-01,lightning_protection,Sabah,107.4
+2026-02-01,lightning_protection,Sabah,107.4
+2026-03-01,lightning_protection,Sabah,107.4
+2026-04-01,lightning_protection,Sabah,116.8
+2026-05-01,lightning_protection,Sabah,116.8
+2026-06-01,lightning_protection,Sabah,116.8
+2026-07-01,lightning_protection,Sabah,116.8
+2026-08-01,lightning_protection,Sabah,123.6
+2026-09-01,lightning_protection,Sabah,123.6
+2026-10-01,lightning_protection,Sabah,123.6
+2023-01-01,lightning_protection,Sarawak,100.0
+2023-02-01,lightning_protection,Sarawak,100.0
+2023-03-01,lightning_protection,Sarawak,161.6
+2023-04-01,lightning_protection,Sarawak,161.6
+2023-05-01,lightning_protection,Sarawak,161.6
+2023-06-01,lightning_protection,Sarawak,161.6
+2023-07-01,lightning_protection,Sarawak,161.6
+2023-08-01,lightning_protection,Sarawak,161.6
+2023-09-01,lightning_protection,Sarawak,161.6
+2023-10-01,lightning_protection,Sarawak,161.6
+2023-11-01,lightning_protection,Sarawak,161.6
+2023-12-01,lightning_protection,Sarawak,161.6
+2024-01-01,lightning_protection,Sarawak,161.6
+2024-02-01,lightning_protection,Sarawak,161.6
+2024-03-01,lightning_protection,Sarawak,161.6
+2024-04-01,lightning_protection,Sarawak,161.6
+2024-05-01,lightning_protection,Sarawak,165.1
+2024-06-01,lightning_protection,Sarawak,165.1
+2024-07-01,lightning_protection,Sarawak,165.1
+2024-08-01,lightning_protection,Sarawak,165.1
+2024-09-01,lightning_protection,Sarawak,165.1
+2024-10-01,lightning_protection,Sarawak,165.1
+2024-11-01,lightning_protection,Sarawak,165.1
+2024-12-01,lightning_protection,Sarawak,165.1
+2025-01-01,lightning_protection,Sarawak,165.1
+2025-02-01,lightning_protection,Sarawak,165.1
+2025-03-01,lightning_protection,Sarawak,165.1
+2025-04-01,lightning_protection,Sarawak,165.1
+2025-05-01,lightning_protection,Sarawak,165.1
+2025-06-01,lightning_protection,Sarawak,165.1
+2025-07-01,lightning_protection,Sarawak,165.1
+2025-08-01,lightning_protection,Sarawak,165.1
+2025-09-01,lightning_protection,Sarawak,165.1
+2025-10-01,lightning_protection,Sarawak,165.1
+2025-11-01,lightning_protection,Sarawak,165.1
+2025-12-01,lightning_protection,Sarawak,165.1
+2026-01-01,lightning_protection,Sarawak,165.1
+2026-02-01,lightning_protection,Sarawak,165.1
+2026-03-01,lightning_protection,Sarawak,165.1
+2026-04-01,lightning_protection,Sarawak,165.1
+2026-05-01,lightning_protection,Sarawak,165.1
+2026-06-01,lightning_protection,Sarawak,165.1
+2026-07-01,lightning_protection,Sarawak,165.1
+2026-08-01,lightning_protection,Sarawak,171.2
+2026-09-01,lightning_protection,Sarawak,171.2
+2026-10-01,lightning_protection,Sarawak,174.3
+2023-01-01,lv_switchboards_600a_above,Sabah,100.0
+2023-02-01,lv_switchboards_600a_above,Sabah,102.0
+2023-03-01,lv_switchboards_600a_above,Sabah,105.6
+2023-04-01,lv_switchboards_600a_above,Sabah,105.8
+2023-05-01,lv_switchboards_600a_above,Sabah,105.8
+2023-06-01,lv_switchboards_600a_above,Sabah,105.9
+2023-07-01,lv_switchboards_600a_above,Sabah,105.9
+2023-08-01,lv_switchboards_600a_above,Sabah,106.6
+2023-09-01,lv_switchboards_600a_above,Sabah,107.5
+2023-10-01,lv_switchboards_600a_above,Sabah,107.0
+2023-11-01,lv_switchboards_600a_above,Sabah,107.0
+2023-12-01,lv_switchboards_600a_above,Sabah,107.0
+2024-01-01,lv_switchboards_600a_above,Sabah,107.0
+2024-02-01,lv_switchboards_600a_above,Sabah,107.1
+2024-03-01,lv_switchboards_600a_above,Sabah,107.1
+2024-04-01,lv_switchboards_600a_above,Sabah,107.1
+2024-05-01,lv_switchboards_600a_above,Sabah,107.4
+2024-06-01,lv_switchboards_600a_above,Sabah,109.6
+2024-07-01,lv_switchboards_600a_above,Sabah,109.6
+2024-08-01,lv_switchboards_600a_above,Sabah,106.1
+2024-09-01,lv_switchboards_600a_above,Sabah,104.6
+2024-10-01,lv_switchboards_600a_above,Sabah,103.2
+2024-11-01,lv_switchboards_600a_above,Sabah,103.0
+2024-12-01,lv_switchboards_600a_above,Sabah,102.7
+2025-01-01,lv_switchboards_600a_above,Sabah,102.7
+2025-02-01,lv_switchboards_600a_above,Sabah,102.7
+2025-03-01,lv_switchboards_600a_above,Sabah,102.7
+2025-04-01,lv_switchboards_600a_above,Sabah,102.7
+2025-05-01,lv_switchboards_600a_above,Sabah,102.7
+2025-06-01,lv_switchboards_600a_above,Sabah,102.7
+2025-07-01,lv_switchboards_600a_above,Sabah,102.7
+2025-08-01,lv_switchboards_600a_above,Sabah,102.7
+2025-09-01,lv_switchboards_600a_above,Sabah,105.1
+2025-10-01,lv_switchboards_600a_above,Sabah,105.1
+2025-11-01,lv_switchboards_600a_above,Sabah,105.1
+2025-12-01,lv_switchboards_600a_above,Sabah,105.1
+2026-01-01,lv_switchboards_600a_above,Sabah,101.8
+2026-02-01,lv_switchboards_600a_above,Sabah,101.8
+2026-03-01,lv_switchboards_600a_above,Sabah,104.3
+2026-04-01,lv_switchboards_600a_above,Sabah,105.2
+2026-05-01,lv_switchboards_600a_above,Sabah,98.8
+2026-06-01,lv_switchboards_600a_above,Sabah,98.8
+2026-07-01,lv_switchboards_600a_above,Sabah,98.8
+2026-08-01,lv_switchboards_600a_above,Sabah,98.7
+2026-09-01,lv_switchboards_600a_above,Sabah,98.7
+2026-10-01,lv_switchboards_600a_above,Sabah,98.7
+2023-01-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-02-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-03-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-04-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-05-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-06-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-07-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-08-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-09-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-10-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-11-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-12-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-01-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-02-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-03-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-04-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-05-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-06-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-07-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-08-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-09-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-10-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-11-01,lv_switchboards_600a_above,Sarawak,100.0
+2024-12-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-01-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-02-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-03-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-04-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-05-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-06-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-07-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-08-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-09-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-10-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-11-01,lv_switchboards_600a_above,Sarawak,100.0
+2025-12-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-01-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-02-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-03-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-04-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-05-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-06-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-07-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-08-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-09-01,lv_switchboards_600a_above,Sarawak,100.0
+2026-10-01,lv_switchboards_600a_above,Sarawak,100.0
+2023-01-01,lv_switchboards_below_600a,Sabah,100.0
+2023-02-01,lv_switchboards_below_600a,Sabah,102.0
+2023-03-01,lv_switchboards_below_600a,Sabah,105.6
+2023-04-01,lv_switchboards_below_600a,Sabah,105.8
+2023-05-01,lv_switchboards_below_600a,Sabah,105.8
+2023-06-01,lv_switchboards_below_600a,Sabah,105.9
+2023-07-01,lv_switchboards_below_600a,Sabah,105.9
+2023-08-01,lv_switchboards_below_600a,Sabah,106.6
+2023-09-01,lv_switchboards_below_600a,Sabah,107.5
+2023-10-01,lv_switchboards_below_600a,Sabah,107.0
+2023-11-01,lv_switchboards_below_600a,Sabah,107.0
+2023-12-01,lv_switchboards_below_600a,Sabah,107.0
+2024-01-01,lv_switchboards_below_600a,Sabah,107.0
+2024-02-01,lv_switchboards_below_600a,Sabah,107.1
+2024-03-01,lv_switchboards_below_600a,Sabah,107.1
+2024-04-01,lv_switchboards_below_600a,Sabah,107.1
+2024-05-01,lv_switchboards_below_600a,Sabah,107.4
+2024-06-01,lv_switchboards_below_600a,Sabah,109.6
+2024-07-01,lv_switchboards_below_600a,Sabah,109.6
+2024-08-01,lv_switchboards_below_600a,Sabah,106.1
+2024-09-01,lv_switchboards_below_600a,Sabah,104.6
+2024-10-01,lv_switchboards_below_600a,Sabah,103.2
+2024-11-01,lv_switchboards_below_600a,Sabah,103.0
+2024-12-01,lv_switchboards_below_600a,Sabah,102.7
+2025-01-01,lv_switchboards_below_600a,Sabah,102.7
+2025-02-01,lv_switchboards_below_600a,Sabah,102.7
+2025-03-01,lv_switchboards_below_600a,Sabah,102.7
+2025-04-01,lv_switchboards_below_600a,Sabah,102.7
+2025-05-01,lv_switchboards_below_600a,Sabah,102.7
+2025-06-01,lv_switchboards_below_600a,Sabah,102.7
+2025-07-01,lv_switchboards_below_600a,Sabah,102.7
+2025-08-01,lv_switchboards_below_600a,Sabah,102.7
+2025-09-01,lv_switchboards_below_600a,Sabah,105.1
+2025-10-01,lv_switchboards_below_600a,Sabah,105.1
+2025-11-01,lv_switchboards_below_600a,Sabah,105.1
+2025-12-01,lv_switchboards_below_600a,Sabah,105.1
+2026-01-01,lv_switchboards_below_600a,Sabah,101.8
+2026-02-01,lv_switchboards_below_600a,Sabah,101.8
+2026-03-01,lv_switchboards_below_600a,Sabah,104.3
+2026-04-01,lv_switchboards_below_600a,Sabah,105.2
+2026-05-01,lv_switchboards_below_600a,Sabah,98.8
+2026-06-01,lv_switchboards_below_600a,Sabah,98.8
+2026-07-01,lv_switchboards_below_600a,Sabah,98.8
+2026-08-01,lv_switchboards_below_600a,Sabah,98.7
+2026-09-01,lv_switchboards_below_600a,Sabah,98.7
+2026-10-01,lv_switchboards_below_600a,Sabah,98.7
+2023-01-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-02-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-03-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-04-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-05-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-06-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-07-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-08-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-09-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-10-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-11-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-12-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-01-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-02-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-03-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-04-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-05-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-06-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-07-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-08-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-09-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-10-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-11-01,lv_switchboards_below_600a,Sarawak,100.0
+2024-12-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-01-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-02-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-03-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-04-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-05-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-06-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-07-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-08-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-09-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-10-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-11-01,lv_switchboards_below_600a,Sarawak,100.0
+2025-12-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-01-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-02-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-03-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-04-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-05-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-06-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-07-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-08-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-09-01,lv_switchboards_below_600a,Sarawak,100.0
+2026-10-01,lv_switchboards_below_600a,Sarawak,100.0
+2023-01-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-02-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-03-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-04-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-05-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-06-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-07-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-08-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-09-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-10-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-11-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-12-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-01-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-02-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-03-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-04-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-05-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-06-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-07-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-08-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-09-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-10-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-11-01,package_air_cooled,Sabah & Sarawak,100.0
+2024-12-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-01-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-02-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-03-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-04-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-05-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-06-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-07-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-08-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-09-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-10-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-11-01,package_air_cooled,Sabah & Sarawak,100.0
+2025-12-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-01-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-02-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-03-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-04-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-05-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-06-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-07-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-08-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-09-01,package_air_cooled,Sabah & Sarawak,100.0
+2026-10-01,package_air_cooled,Sabah & Sarawak,100.0
+2023-01-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-02-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-03-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-04-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-05-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-06-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-07-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-08-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-09-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-10-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-11-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-12-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-01-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-02-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-03-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-04-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-05-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-06-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-07-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-08-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-09-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-10-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-11-01,package_water_cooled,Sabah & Sarawak,100.0
+2024-12-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-01-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-02-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-03-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-04-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-05-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-06-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-07-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-08-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-09-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-10-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-11-01,package_water_cooled,Sabah & Sarawak,100.0
+2025-12-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-01-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-02-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-03-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-04-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-05-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-06-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-07-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-08-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-09-01,package_water_cooled,Sabah & Sarawak,100.0
+2026-10-01,package_water_cooled,Sabah & Sarawak,100.0
+2023-01-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-02-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-03-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-04-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-05-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-06-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-07-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-08-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-09-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-10-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-11-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-12-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-01-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-02-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-03-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-04-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-05-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-06-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-07-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-08-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-09-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-10-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-11-01,pump_chilled_water,Sabah & Sarawak,100.0
+2024-12-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-01-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-02-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-03-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-04-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-05-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-06-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-07-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-08-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-09-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-10-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-11-01,pump_chilled_water,Sabah & Sarawak,100.0
+2025-12-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-01-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-02-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-03-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-04-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-05-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-06-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-07-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-08-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-09-01,pump_chilled_water,Sabah & Sarawak,100.0
+2026-10-01,pump_chilled_water,Sabah & Sarawak,100.0
+2023-01-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-02-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-03-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-04-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-05-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-06-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-07-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-08-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-09-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-10-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-11-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-12-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-01-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-02-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-03-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-04-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-05-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-06-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-07-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-08-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-09-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-10-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-11-01,pump_condenser_water,Sabah & Sarawak,100.0
+2024-12-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-01-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-02-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-03-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-04-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-05-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-06-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-07-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-08-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-09-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-10-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-11-01,pump_condenser_water,Sabah & Sarawak,100.0
+2025-12-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-01-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-02-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-03-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-04-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-05-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-06-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-07-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-08-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-09-01,pump_condenser_water,Sabah & Sarawak,100.0
+2026-10-01,pump_condenser_water,Sabah & Sarawak,100.0
+2023-01-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-02-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-03-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-04-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-05-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-06-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-07-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-08-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-09-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-10-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-11-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-12-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-01-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-02-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-03-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-04-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-05-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-06-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-07-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-08-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-09-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-10-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-11-01,pump_hose_reel,Sabah & Sarawak,100.0
+2024-12-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-01-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-02-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-03-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-04-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-05-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-06-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-07-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-08-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-09-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-10-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-11-01,pump_hose_reel,Sabah & Sarawak,100.0
+2025-12-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-01-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-02-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-03-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-04-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-05-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-06-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-07-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-08-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-09-01,pump_hose_reel,Sabah & Sarawak,100.0
+2026-10-01,pump_hose_reel,Sabah & Sarawak,100.0
+2023-01-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-02-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-03-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-04-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-05-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-06-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-07-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-08-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-09-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-10-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-11-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-12-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-01-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-02-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-03-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-04-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-05-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-06-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-07-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-08-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-09-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-10-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-11-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2024-12-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-01-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-02-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-03-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-04-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-05-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-06-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-07-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-08-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-09-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-10-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-11-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2025-12-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-01-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-02-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-03-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-04-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-05-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-06-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-07-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-08-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-09-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2026-10-01,split_ceiling_cassette,Sabah & Sarawak,100.0
+2023-01-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-02-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-03-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-04-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-05-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-06-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-07-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-08-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-09-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-10-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-11-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-12-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-01-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-02-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-03-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-04-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-05-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-06-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-07-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-08-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-09-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-10-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-11-01,split_wall_mounted,Sabah & Sarawak,100.0
+2024-12-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-01-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-02-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-03-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-04-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-05-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-06-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-07-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-08-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-09-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-10-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-11-01,split_wall_mounted,Sabah & Sarawak,100.0
+2025-12-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-01-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-02-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-03-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-04-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-05-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-06-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-07-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-08-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-09-01,split_wall_mounted,Sabah & Sarawak,100.0
+2026-10-01,split_wall_mounted,Sabah & Sarawak,100.0
+2023-01-01,switchgears_above_1kv,Sabah,100.0
+2023-02-01,switchgears_above_1kv,Sabah,100.0
+2023-03-01,switchgears_above_1kv,Sabah,100.0
+2023-04-01,switchgears_above_1kv,Sabah,100.0
+2023-05-01,switchgears_above_1kv,Sabah,100.0
+2023-06-01,switchgears_above_1kv,Sabah,100.0
+2023-07-01,switchgears_above_1kv,Sabah,100.0
+2023-08-01,switchgears_above_1kv,Sabah,100.0
+2023-09-01,switchgears_above_1kv,Sabah,100.0
+2023-10-01,switchgears_above_1kv,Sabah,103.7
+2023-11-01,switchgears_above_1kv,Sabah,105.0
+2023-12-01,switchgears_above_1kv,Sabah,100.3
+2024-01-01,switchgears_above_1kv,Sabah,100.3
+2024-02-01,switchgears_above_1kv,Sabah,98.6
+2024-03-01,switchgears_above_1kv,Sabah,98.6
+2024-04-01,switchgears_above_1kv,Sabah,98.6
+2024-05-01,switchgears_above_1kv,Sabah,98.6
+2024-06-01,switchgears_above_1kv,Sabah,98.6
+2024-07-01,switchgears_above_1kv,Sabah,98.6
+2024-08-01,switchgears_above_1kv,Sabah,94.5
+2024-09-01,switchgears_above_1kv,Sabah,94.5
+2024-10-01,switchgears_above_1kv,Sabah,86.6
+2024-11-01,switchgears_above_1kv,Sabah,86.6
+2024-12-01,switchgears_above_1kv,Sabah,90.2
+2025-01-01,switchgears_above_1kv,Sabah,90.2
+2025-02-01,switchgears_above_1kv,Sabah,88.7
+2025-03-01,switchgears_above_1kv,Sabah,88.7
+2025-04-01,switchgears_above_1kv,Sabah,88.7
+2025-05-01,switchgears_above_1kv,Sabah,88.7
+2025-06-01,switchgears_above_1kv,Sabah,88.7
+2025-07-01,switchgears_above_1kv,Sabah,88.7
+2025-08-01,switchgears_above_1kv,Sabah,88.7
+2025-09-01,switchgears_above_1kv,Sabah,85.0
+2025-10-01,switchgears_above_1kv,Sabah,85.0
+2025-11-01,switchgears_above_1kv,Sabah,85.0
+2025-12-01,switchgears_above_1kv,Sabah,85.0
+2026-01-01,switchgears_above_1kv,Sabah,85.0
+2026-02-01,switchgears_above_1kv,Sabah,85.0
+2026-03-01,switchgears_above_1kv,Sabah,85.0
+2026-04-01,switchgears_above_1kv,Sabah,85.0
+2026-05-01,switchgears_above_1kv,Sabah,85.0
+2026-06-01,switchgears_above_1kv,Sabah,85.0
+2026-07-01,switchgears_above_1kv,Sabah,90.227242
+2026-08-01,switchgears_above_1kv,Sabah,95.4
+2026-09-01,switchgears_above_1kv,Sabah,95.4
+2026-10-01,switchgears_above_1kv,Sabah,104.9
+2023-01-01,switchgears_above_1kv,Sarawak,100.0
+2023-02-01,switchgears_above_1kv,Sarawak,100.0
+2023-03-01,switchgears_above_1kv,Sarawak,100.0
+2023-04-01,switchgears_above_1kv,Sarawak,100.0
+2023-05-01,switchgears_above_1kv,Sarawak,100.0
+2023-06-01,switchgears_above_1kv,Sarawak,100.0
+2023-07-01,switchgears_above_1kv,Sarawak,100.0
+2023-08-01,switchgears_above_1kv,Sarawak,100.0
+2023-09-01,switchgears_above_1kv,Sarawak,100.0
+2023-10-01,switchgears_above_1kv,Sarawak,100.0
+2023-11-01,switchgears_above_1kv,Sarawak,100.0
+2023-12-01,switchgears_above_1kv,Sarawak,100.0
+2024-01-01,switchgears_above_1kv,Sarawak,100.0
+2024-02-01,switchgears_above_1kv,Sarawak,100.0
+2024-03-01,switchgears_above_1kv,Sarawak,100.0
+2024-04-01,switchgears_above_1kv,Sarawak,100.0
+2024-05-01,switchgears_above_1kv,Sarawak,100.0
+2024-06-01,switchgears_above_1kv,Sarawak,100.0
+2024-07-01,switchgears_above_1kv,Sarawak,100.0
+2024-08-01,switchgears_above_1kv,Sarawak,100.0
+2024-09-01,switchgears_above_1kv,Sarawak,100.0
+2024-10-01,switchgears_above_1kv,Sarawak,100.0
+2024-11-01,switchgears_above_1kv,Sarawak,100.0
+2024-12-01,switchgears_above_1kv,Sarawak,100.0
+2025-01-01,switchgears_above_1kv,Sarawak,100.0
+2025-02-01,switchgears_above_1kv,Sarawak,100.0
+2025-03-01,switchgears_above_1kv,Sarawak,100.0
+2025-04-01,switchgears_above_1kv,Sarawak,100.0
+2025-05-01,switchgears_above_1kv,Sarawak,100.0
+2025-06-01,switchgears_above_1kv,Sarawak,100.0
+2025-07-01,switchgears_above_1kv,Sarawak,100.0
+2025-08-01,switchgears_above_1kv,Sarawak,100.0
+2025-09-01,switchgears_above_1kv,Sarawak,100.0
+2025-10-01,switchgears_above_1kv,Sarawak,100.0
+2025-11-01,switchgears_above_1kv,Sarawak,100.0
+2025-12-01,switchgears_above_1kv,Sarawak,100.0
+2026-01-01,switchgears_above_1kv,Sarawak,100.0
+2026-02-01,switchgears_above_1kv,Sarawak,100.0
+2026-03-01,switchgears_above_1kv,Sarawak,100.0
+2026-04-01,switchgears_above_1kv,Sarawak,100.0
+2026-05-01,switchgears_above_1kv,Sarawak,100.0
+2026-06-01,switchgears_above_1kv,Sarawak,100.0
+2026-07-01,switchgears_above_1kv,Sarawak,100.0
+2026-08-01,switchgears_above_1kv,Sarawak,100.0
+2026-09-01,switchgears_above_1kv,Sarawak,100.0
+2026-10-01,switchgears_above_1kv,Sarawak,100.0
+2023-01-01,transformer_cast_resin,Sabah,100.0
+2023-02-01,transformer_cast_resin,Sabah,100.0
+2023-03-01,transformer_cast_resin,Sabah,100.0
+2023-04-01,transformer_cast_resin,Sabah,100.0
+2023-05-01,transformer_cast_resin,Sabah,100.0
+2023-06-01,transformer_cast_resin,Sabah,100.0
+2023-07-01,transformer_cast_resin,Sabah,100.0
+2023-08-01,transformer_cast_resin,Sabah,100.0
+2023-09-01,transformer_cast_resin,Sabah,100.0
+2023-10-01,transformer_cast_resin,Sabah,100.0
+2023-11-01,transformer_cast_resin,Sabah,100.0
+2023-12-01,transformer_cast_resin,Sabah,100.0
+2024-01-01,transformer_cast_resin,Sabah,100.0
+2024-02-01,transformer_cast_resin,Sabah,100.0
+2024-03-01,transformer_cast_resin,Sabah,100.0
+2024-04-01,transformer_cast_resin,Sabah,100.0
+2024-05-01,transformer_cast_resin,Sabah,100.0
+2024-06-01,transformer_cast_resin,Sabah,100.0
+2024-07-01,transformer_cast_resin,Sabah,100.0
+2024-08-01,transformer_cast_resin,Sabah,100.0
+2024-09-01,transformer_cast_resin,Sabah,100.0
+2024-10-01,transformer_cast_resin,Sabah,100.0
+2024-11-01,transformer_cast_resin,Sabah,100.0
+2024-12-01,transformer_cast_resin,Sabah,100.0
+2025-01-01,transformer_cast_resin,Sabah,100.0
+2025-02-01,transformer_cast_resin,Sabah,100.0
+2025-03-01,transformer_cast_resin,Sabah,100.0
+2025-04-01,transformer_cast_resin,Sabah,100.0
+2025-05-01,transformer_cast_resin,Sabah,100.0
+2025-06-01,transformer_cast_resin,Sabah,100.0
+2025-07-01,transformer_cast_resin,Sabah,100.0
+2025-08-01,transformer_cast_resin,Sabah,100.0
+2025-09-01,transformer_cast_resin,Sabah,100.0
+2025-10-01,transformer_cast_resin,Sabah,100.0
+2025-11-01,transformer_cast_resin,Sabah,100.0
+2025-12-01,transformer_cast_resin,Sabah,100.0
+2026-01-01,transformer_cast_resin,Sabah,100.0
+2026-02-01,transformer_cast_resin,Sabah,100.0
+2026-03-01,transformer_cast_resin,Sabah,100.0
+2026-04-01,transformer_cast_resin,Sabah,100.0
+2026-05-01,transformer_cast_resin,Sabah,100.0
+2026-06-01,transformer_cast_resin,Sabah,100.0
+2026-07-01,transformer_cast_resin,Sabah,100.0
+2026-08-01,transformer_cast_resin,Sabah,100.0
+2026-09-01,transformer_cast_resin,Sabah,100.0
+2026-10-01,transformer_cast_resin,Sabah,100.0
+2023-01-01,transformer_cast_resin,Sarawak,100.0
+2023-02-01,transformer_cast_resin,Sarawak,93.7
+2023-03-01,transformer_cast_resin,Sarawak,93.7
+2023-04-01,transformer_cast_resin,Sarawak,93.7
+2023-05-01,transformer_cast_resin,Sarawak,95.6
+2023-06-01,transformer_cast_resin,Sarawak,96.7
+2023-07-01,transformer_cast_resin,Sarawak,96.7
+2023-08-01,transformer_cast_resin,Sarawak,96.7
+2023-09-01,transformer_cast_resin,Sarawak,97.2
+2023-10-01,transformer_cast_resin,Sarawak,100.3
+2023-11-01,transformer_cast_resin,Sarawak,100.9
+2023-12-01,transformer_cast_resin,Sarawak,100.9
+2024-01-01,transformer_cast_resin,Sarawak,100.9
+2024-02-01,transformer_cast_resin,Sarawak,100.9
+2024-03-01,transformer_cast_resin,Sarawak,101.1
+2024-04-01,transformer_cast_resin,Sarawak,101.1
+2024-05-01,transformer_cast_resin,Sarawak,102.4
+2024-06-01,transformer_cast_resin,Sarawak,102.4
+2024-07-01,transformer_cast_resin,Sarawak,102.4
+2024-08-01,transformer_cast_resin,Sarawak,102.2
+2024-09-01,transformer_cast_resin,Sarawak,102.1
+2024-10-01,transformer_cast_resin,Sarawak,102.1
+2024-11-01,transformer_cast_resin,Sarawak,104.2
+2024-12-01,transformer_cast_resin,Sarawak,104.2
+2025-01-01,transformer_cast_resin,Sarawak,102.9
+2025-02-01,transformer_cast_resin,Sarawak,103.1
+2025-03-01,transformer_cast_resin,Sarawak,103.1
+2025-04-01,transformer_cast_resin,Sarawak,103.1
+2025-05-01,transformer_cast_resin,Sarawak,103.1
+2025-06-01,transformer_cast_resin,Sarawak,103.1
+2025-07-01,transformer_cast_resin,Sarawak,103.1
+2025-08-01,transformer_cast_resin,Sarawak,103.3
+2025-09-01,transformer_cast_resin,Sarawak,103.1
+2025-10-01,transformer_cast_resin,Sarawak,103.1
+2025-11-01,transformer_cast_resin,Sarawak,103.1
+2025-12-01,transformer_cast_resin,Sarawak,103.1
+2026-01-01,transformer_cast_resin,Sarawak,103.1
+2026-02-01,transformer_cast_resin,Sarawak,103.1
+2026-03-01,transformer_cast_resin,Sarawak,103.1
+2026-04-01,transformer_cast_resin,Sarawak,105.9
+2026-05-01,transformer_cast_resin,Sarawak,105.9
+2026-06-01,transformer_cast_resin,Sarawak,105.9
+2026-07-01,transformer_cast_resin,Sarawak,105.9
+2026-08-01,transformer_cast_resin,Sarawak,105.9
+2026-09-01,transformer_cast_resin,Sarawak,106.5
+2026-10-01,transformer_cast_resin,Sarawak,106.5
+2023-01-01,transformer_hermetically_sealed,Sabah,100.0
+2023-02-01,transformer_hermetically_sealed,Sabah,100.0
+2023-03-01,transformer_hermetically_sealed,Sabah,100.0
+2023-04-01,transformer_hermetically_sealed,Sabah,100.0
+2023-05-01,transformer_hermetically_sealed,Sabah,100.0
+2023-06-01,transformer_hermetically_sealed,Sabah,100.0
+2023-07-01,transformer_hermetically_sealed,Sabah,100.0
+2023-08-01,transformer_hermetically_sealed,Sabah,100.0
+2023-09-01,transformer_hermetically_sealed,Sabah,100.0
+2023-10-01,transformer_hermetically_sealed,Sabah,100.0
+2023-11-01,transformer_hermetically_sealed,Sabah,100.0
+2023-12-01,transformer_hermetically_sealed,Sabah,100.0
+2024-01-01,transformer_hermetically_sealed,Sabah,100.0
+2024-02-01,transformer_hermetically_sealed,Sabah,100.0
+2024-03-01,transformer_hermetically_sealed,Sabah,100.0
+2024-04-01,transformer_hermetically_sealed,Sabah,100.0
+2024-05-01,transformer_hermetically_sealed,Sabah,100.0
+2024-06-01,transformer_hermetically_sealed,Sabah,100.0
+2024-07-01,transformer_hermetically_sealed,Sabah,100.0
+2024-08-01,transformer_hermetically_sealed,Sabah,100.0
+2024-09-01,transformer_hermetically_sealed,Sabah,100.0
+2024-10-01,transformer_hermetically_sealed,Sabah,100.0
+2024-11-01,transformer_hermetically_sealed,Sabah,100.0
+2024-12-01,transformer_hermetically_sealed,Sabah,100.0
+2025-01-01,transformer_hermetically_sealed,Sabah,100.0
+2025-02-01,transformer_hermetically_sealed,Sabah,100.0
+2025-03-01,transformer_hermetically_sealed,Sabah,100.0
+2025-04-01,transformer_hermetically_sealed,Sabah,100.0
+2025-05-01,transformer_hermetically_sealed,Sabah,100.0
+2025-06-01,transformer_hermetically_sealed,Sabah,100.0
+2025-07-01,transformer_hermetically_sealed,Sabah,100.0
+2025-08-01,transformer_hermetically_sealed,Sabah,100.0
+2025-09-01,transformer_hermetically_sealed,Sabah,100.0
+2025-10-01,transformer_hermetically_sealed,Sabah,100.0
+2025-11-01,transformer_hermetically_sealed,Sabah,100.0
+2025-12-01,transformer_hermetically_sealed,Sabah,100.0
+2026-01-01,transformer_hermetically_sealed,Sabah,100.0
+2026-02-01,transformer_hermetically_sealed,Sabah,100.0
+2026-03-01,transformer_hermetically_sealed,Sabah,100.0
+2026-04-01,transformer_hermetically_sealed,Sabah,100.0
+2026-05-01,transformer_hermetically_sealed,Sabah,100.0
+2026-06-01,transformer_hermetically_sealed,Sabah,100.0
+2026-07-01,transformer_hermetically_sealed,Sabah,100.0
+2026-08-01,transformer_hermetically_sealed,Sabah,100.0
+2026-09-01,transformer_hermetically_sealed,Sabah,100.0
+2026-10-01,transformer_hermetically_sealed,Sabah,100.0
+2023-01-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-02-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-03-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-04-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-05-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-06-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-07-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-08-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-09-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-10-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-11-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-12-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-01-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-02-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-03-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-04-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-05-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-06-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-07-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-08-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-09-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-10-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-11-01,transformer_hermetically_sealed,Sarawak,100.0
+2024-12-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-01-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-02-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-03-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-04-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-05-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-06-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-07-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-08-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-09-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-10-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-11-01,transformer_hermetically_sealed,Sarawak,100.0
+2025-12-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-01-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-02-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-03-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-04-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-05-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-06-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-07-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-08-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-09-01,transformer_hermetically_sealed,Sarawak,100.0
+2026-10-01,transformer_hermetically_sealed,Sarawak,100.0
+2023-01-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-02-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-03-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-04-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-05-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-06-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-07-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-08-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-09-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-10-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-11-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-12-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-01-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-02-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-03-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-04-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-05-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-06-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-07-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-08-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-09-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-10-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-11-01,vrv_indoor,Sabah & Sarawak,100.0
+2024-12-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-01-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-02-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-03-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-04-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-05-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-06-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-07-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-08-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-09-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-10-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-11-01,vrv_indoor,Sabah & Sarawak,100.0
+2025-12-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-01-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-02-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-03-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-04-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-05-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-06-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-07-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-08-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-09-01,vrv_indoor,Sabah & Sarawak,100.0
+2026-10-01,vrv_indoor,Sabah & Sarawak,100.0
+2023-01-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-02-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-03-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-04-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-05-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-06-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-07-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-08-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-09-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-10-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-11-01,vrv_outdoor,Sabah & Sarawak,100.0
+2023-12-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-01-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-02-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-03-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-04-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-05-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-06-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-07-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-08-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-09-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-10-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-11-01,vrv_outdoor,Sabah & Sarawak,100.0
+2024-12-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-01-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-02-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-03-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-04-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-05-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-06-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-07-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-08-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-09-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-10-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-11-01,vrv_outdoor,Sabah & Sarawak,100.0
+2025-12-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-01-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-02-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-03-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-04-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-05-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-06-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-07-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-08-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-09-01,vrv_outdoor,Sabah & Sarawak,100.0
+2026-10-01,vrv_outdoor,Sabah & Sarawak,100.0

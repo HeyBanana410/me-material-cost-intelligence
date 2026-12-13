@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "me-material-cost-intelligence",
+  "title": "M&E Material Cost Intelligence — Malaysia Official Index Monitor",
+  "description": "Monitor official monthly mechanical and electrical unit price indices published by the Department of Statistics Malaysia via OpenDOSM.",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

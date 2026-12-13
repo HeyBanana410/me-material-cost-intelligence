@@ -1,0 +1,195 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "record_id",
+      "country",
+      "region",
+      "item",
+      "item_label",
+      "date",
+      "index_value",
+      "base_period",
+      "mom_change_pct",
+      "yoy_change_pct",
+      "six_month_change_pct",
+      "revision_detected",
+      "previous_published_value",
+      "revision_delta",
+      "revision_check_applied",
+      "source_agency",
+      "source_dataset",
+      "source_url",
+      "retrieved_at"
+    ],
+    "properties": {
+      "record_id": {
+        "type": "string",
+        "description": "Stable identifier built from country, region, item and observation month.",
+        "pattern": "^MY\\|(PENINSULAR|SABAH|SARAWAK|SABAH_SARAWAK)\\|[a-z0-9]+(?:_[a-z0-9]+)*\\|[0-9]{4}-(0[1-9]|1[0-2])$",
+        "examples": [
+          "MY|PENINSULAR|switchgears_above_1kv|2026-10"
+        ]
+      },
+      "country": {
+        "type": "string",
+        "description": "ISO 3166-1 alpha-2 country code.",
+        "const": "MY"
+      },
+      "region": {
+        "type": "string",
+        "description": "Official geographic series code.",
+        "enum": [
+          "PENINSULAR",
+          "SABAH",
+          "SARAWAK",
+          "SABAH_SARAWAK"
+        ]
+      },
+      "item": {
+        "type": "string",
+        "description": "OpenDOSM item code.",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      },
+      "item_label": {
+        "type": "string",
+        "description": "Human-readable label for the item.",
+        "minLength": 1
+      },
+      "date": {
+        "type": "string",
+        "description": "Observation date, set to the first day of the reported month.",
+        "format": "date",
+        "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-01$"
+      },
+      "index_value": {
+        "type": "number",
+        "description": "Published unit price index.",
+        "minimum": 0
+      },
+      "base_period": {
+        "type": "string",
+        "description": "Index base month, January 2023 = 100.",
+        "const": "2023-01"
+      },
+      "mom_change_pct": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Percentage change from one month earlier, or null when unavailable."
+      },
+      "yoy_change_pct": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Percentage change from twelve months earlier, or null when unavailable."
+      },
+      "six_month_change_pct": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Percentage change from six months earlier, or null when unavailable."
+      },
+      "revision_detected": {
+        "type": "boolean",
+        "description": "True when the published index differs from the comparable snapshot."
+      },
+      "previous_published_value": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Index value in the previous comparable snapshot, or null when unavailable."
+      },
+      "revision_delta": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Current index minus previous published index, in index points, or null without a comparison."
+      },
+      "revision_check_applied": {
+        "type": "boolean",
+        "description": "Whether a comparable snapshot value was checked for this record."
+      },
+      "source_agency": {
+        "type": "string",
+        "description": "Publisher of the official index.",
+        "const": "Department of Statistics Malaysia"
+      },
+      "source_dataset": {
+        "type": "string",
+        "description": "OpenDOSM data catalogue identifier.",
+        "enum": [
+          "bci_mechelec_peninsular",
+          "bci_mechelec_sabah_sarawak"
+        ]
+      },
+      "source_url": {
+        "type": "string",
+        "description": "Direct URL of the official CSV.",
+        "format": "uri"
+      },
+      "retrieved_at": {
+        "type": "string",
+        "description": "RFC 3339 timestamp when the source was retrieved.",
+        "format": "date-time"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Index overview",
+      "transformation": {
+        "fields": [
+          "region",
+          "item_label",
+          "date",
+          "index_value",
+          "mom_change_pct",
+          "yoy_change_pct",
+          "revision_detected"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "region": {
+            "label": "Region",
+            "format": "text"
+          },
+          "item_label": {
+            "label": "Item",
+            "format": "text"
+          },
+          "date": {
+            "label": "Month",
+            "format": "text"
+          },
+          "index_value": {
+            "label": "Index",
+            "format": "number"
+          },
+          "mom_change_pct": {
+            "label": "MoM (%)",
+            "format": "number"
+          },
+          "yoy_change_pct": {
+            "label": "YoY (%)",
+            "format": "number"
+          },
+          "revision_detected": {
+            "label": "Revision detected",
+            "format": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

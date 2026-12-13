@@ -1,0 +1,95 @@
+{
+  "title": "M&E Material Cost Intelligence — Malaysia Official Index Monitor input",
+  "description": "Select monthly OpenDOSM M&E index records and optional change and revision checks.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "run_mode": {
+      "title": "Run mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Latest month, historical records, or changes.",
+      "enum": [
+        "latest",
+        "history",
+        "changes"
+      ],
+      "default": "latest"
+    },
+    "geography": {
+      "title": "Geography",
+      "type": "string",
+      "editor": "select",
+      "description": "Select an official geographic series. Sabah & Sarawak selects the joint series.",
+      "enum": [
+        "all",
+        "peninsular",
+        "sabah",
+        "sarawak",
+        "sabah_sarawak"
+      ],
+      "enumTitles": [
+        "All official series",
+        "Peninsular Malaysia",
+        "Sabah",
+        "Sarawak",
+        "Sabah & Sarawak"
+      ],
+      "default": "all"
+    },
+    "items": {
+      "title": "Items",
+      "type": "array",
+      "editor": "stringList",
+      "description": "OpenDOSM item codes. Omit or leave empty to include all items.",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "date_from": {
+      "title": "Start month",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Inclusive start month in YYYY-MM format.",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "date_to": {
+      "title": "End month",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Inclusive end month in YYYY-MM format.",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "include_metrics": {
+      "title": "Include metrics",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Calculate monthly, annual and six-month percentage changes when comparable values exist.",
+      "default": true
+    },
+    "detect_revisions": {
+      "title": "Detect revisions",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Compare published index values with an earlier snapshot when available.",
+      "default": true
+    },
+    "change_threshold_pct": {
+      "title": "Change threshold (%)",
+      "type": "number",
+      "editor": "number",
+      "description": "Minimum absolute percentage change in changes mode.",
+      "minimum": 0,
+      "default": 0
+    },
+    "snapshotStoreName": {
+      "title": "Snapshot store name",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional name of the Apify Key-Value Store for revision snapshots."
+    }
+  },
+  "required": []
+}
