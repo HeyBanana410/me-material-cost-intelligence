@@ -152,3 +152,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 .venv/Scripts/python.exe -m pytest -q
 ```
+
+## AI Agent Skill Usage
+
+Import this repository's [SKILL.md](SKILL.md) into your agent's skill library. Invoke `me-material-cost-intelligence` for DOSM M&E index lookups, monthly or annual changes, or published revisions. The skill lists supported item codes and geographies and explains how to call the Apify Actor.

@@ -1,0 +1,28 @@
+name: Monthly Telegram patrol
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 2 12,20 * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monthly-telegram-patrol
+  cancel-in-progress: false
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run Apify patrol and notify Telegram
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 -m ops.monthly_telegram_patrol
