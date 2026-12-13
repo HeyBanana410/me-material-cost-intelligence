@@ -80,15 +80,14 @@
       "title": "Change threshold (%)",
       "type": "number",
       "editor": "number",
-      "description": "Minimum absolute percentage change in changes mode.",
-      "minimum": 0,
-      "default": 0
+      "description": "Minimum absolute monthly or annual percentage change in changes mode. Omit to select nonzero monthly changes and revisions.",
+      "minimum": 0
     },
     "snapshotStoreName": {
       "title": "Snapshot store name",
       "type": "string",
       "editor": "textfield",
-      "description": "Optional name of the Apify Key-Value Store for revision snapshots."
+      "description": "Optional name of the Apify Key-Value Store for revision snapshots and the durable charging ledger."
     }
   },
   "required": []
