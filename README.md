@@ -14,7 +14,9 @@ Track official Malaysian mechanical and electrical (M&E) construction material a
 
 ## Example output
 
-[![M&E Material Cost Intelligence dataset table from a successful Apify run](https://api.apify.com/v2/key-value-stores/rcckjwFRsuqfHjYmn/records/me-output.png?signature=1uGyP8KOSTgGCNelnGZIj)](assets/output-example.png)
+![M&E Material Cost Intelligence dataset table from a successful Apify run](https://api.apify.com/v2/key-value-stores/rcckjwFRsuqfHjYmn/records/me-output.png?signature=1uGyP8KOSTgGCNelnGZIj)
+
+[Repository PNG](assets/output-example.png)
 
 This fixture-based October 2026 Peninsular busduct record shows the full 19-field dataset output. A newly observed month has no earlier snapshot value to compare.
 
@@ -46,7 +48,9 @@ Run status, source errors, snapshot health and event counts are available in `RU
 
 ## How to run
 
-[![M&E Material Cost Intelligence default Input in Apify Console](https://api.apify.com/v2/key-value-stores/rcckjwFRsuqfHjYmn/records/me-input.png?signature=7vCUZYkatldBqotekZRQ)](assets/input-example.png)
+![M&E Material Cost Intelligence default Input in Apify Console](https://api.apify.com/v2/key-value-stores/rcckjwFRsuqfHjYmn/records/me-input.png?signature=7vCUZYkatldBqotekZRQ)
+
+[Repository PNG](assets/input-example.png)
 
 Start the Actor from Apify Store with `{}` to retrieve the latest observation for each region and item. Choose `history` for a date window or `changes` for revisions and threshold monitoring. To compare publications over time, run after each DOSM release and reuse an accessible `snapshotStoreName`.
 
